@@ -3,7 +3,7 @@
     {
       "id": "rclone",
       "name": "Cloud storage (rclone)",
-      "description": "Lets OpenCrate keep backups in Dropbox without the Dropbox app (uses the rclone program).",
+      "description": "Lets OpenCrate keep backups in cloud services and on servers without their apps (uses the rclone program).",
       "version": "1.76.1",
       "min_app_version": "0.1.31",
       "platforms": {
