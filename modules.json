@@ -1,0 +1,19 @@
+{
+  "modules": [
+    {
+      "id": "rclone",
+      "name": "Cloud storage (rclone)",
+      "description": "Lets OpenCrate keep backups in Dropbox without the Dropbox app (uses the rclone program).",
+      "version": "1.76.1",
+      "min_app_version": "0.1.31",
+      "platforms": {
+        "darwin-aarch64": {
+          "url": "https://github.com/WhatMeansGithub/OpenCrate-releases/releases/download/module-rclone-1.76.1/rclone-1.76.1-darwin-aarch64.tar.gz",
+          "size": 30195400,
+          "sha256": "01e34f534787d921ceb2c7af1a650297a2511610e82520796302ed81cd17742c",
+          "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNmhKSm10bnkrWW9LWGExT2hYOWRPU281UU5sdkViNmovLzJLb0V2YldYQTJEMGdtWFNKYzYzYTNNaUhrK01WbWtFbjZPdHdlK2JEVmlWWmdQekMvQUg3elRQeHVxYlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTM4ODY5CWZpbGU6cmNsb25lLTEuNzYuMS1kYXJ3aW4tYWFyY2g2NC50YXIuZ3oKN3FCUDlPcDZmM0htb0VvNW1kMS9YR0cxZTY5UlcrM3NDd210UE9TdU9RUmZYcUZPVDhENytjSjdKbGFCVE5oME4rWFRxVTU3T0R4b3ZZeXV0bnFoQXc9PQo="
+        }
+      }
+    }
+  ]
+}
