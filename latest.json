@@ -6,6 +6,10 @@
     "darwin-aarch64": {
       "url": "https://github.com/WhatMeansGithub/OpenCrate-releases/releases/download/v0.1.32-alpha/OpenCrate_aarch64.app.tar.gz",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNmhKSm10bnkrWXQ5U29rWEdXTFF2L1JKM0RpTjJDVGcvWVpyYWZEMHFwTFJWcXNJL29XK3JnQ1g2QUU5RHF5TGZKWWtRL1orMzZpM2wzYlVnTVpFSGhhbjRBMXdjbWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDE1NjUwCWZpbGU6T3BlbkNyYXRlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMzIKcGtBelJ2RTdYTFdQRUhKVDY3SjVOTVFaQmliTUU3Y2tpeWJpWGh6Zzd4TWtFOXY3azlxUjBXekNSZ2RmVlRoZlhRbXd3NWNGY210emFaa2tPYzVSQUE9PQo="
+    },
+    "darwin-x86_64": {
+      "url": "https://github.com/WhatMeansGithub/OpenCrate-releases/releases/download/v0.1.32-alpha/OpenCrate_x64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNmhKSm10bnkrWXNEM2lIUFdFQ0plbWFpelIrWmtSQ1gxUkEzZjVXK0pyaUtWbGQrc1RDa0pQYWNETzVSQ0ZNbU1zbXdyRlF0YUl6QjFKd25TWUhoUzNuSUxuZG1reUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDI3MDM2CWZpbGU6T3BlbkNyYXRlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMzIKb0FJVktvclorVDg3WWVIKzA4R2o4UXNYc2NnWm5oUkc5NzlFUkNRV1VkNUVMZ3Q1U3poNGVQdkp2YmV1TnEvLzdSdzNDMHNkTTNCUStSOTVrcExzQUE9PQo="
     }
   }
 }
