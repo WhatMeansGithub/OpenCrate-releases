@@ -1,0 +1,2141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OpenCrate user manual</title>
+<meta name="description" content="How to install and use OpenCrate: libraries, sync, Tidy, USB sticks, backups and settings.">
+<meta name="theme-color" content="#07090a">
+<meta property="og:title" content="OpenCrate user manual">
+<meta property="og:description" content="How to install and use OpenCrate: libraries, sync, Tidy, USB sticks, backups and settings.">
+<meta property="og:image" content="assets/icon.png">
+<link rel="icon" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="32" height="32">OpenCrate <span class="tag">ALPHA</span></a>
+    <nav class="nav" id="nav">
+      <a href="index.html#features">Features</a>
+      <a href="download.html">Download</a>
+      <a href="faq.html">FAQ</a>
+      <a href="manual.html" aria-current="page">Manual</a>
+      <a href="whats-new.html">What's new</a>
+      <a class="gh" href="https://github.com/WhatMeansGithub/OpenCrate-releases" title="OpenCrate on GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 .2a8 8 0 0 0-2.5 15.6c.4.1.55-.17.55-.38v-1.4c-2.23.48-2.7-1.07-2.7-1.07-.36-.93-.89-1.17-.89-1.17-.73-.5.05-.49.05-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.83-2.15-.09-.2-.36-1.02.08-2.12 0 0 .67-.22 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.52.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.74.54 1.49v2.21c0 .21.15.46.55.38A8 8 0 0 0 8 .2z"/></svg><span>GitHub</span></a>
+      <a class="btn btn-primary btn-sm" href="download.html" data-download><span data-label>Download</span></a>
+    </nav>
+    <a class="btn btn-sm btn-donate" href="https://ko-fi.com/whatmeansgithub" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9.2C1.1 8.4 3.2 5 6.6 5c2 0 3.7 1.1 5.4 3 1.7-1.9 3.4-3 5.4-3 3.4 0 5.5 3.4 4.1 6.8C19.5 16.4 12 21 12 21z"/></svg>Donate</a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="page-head">
+    <div class="wrap">
+      <span class="eyebrow">Manual</span>
+      <h1>User manual</h1>
+      <p>Everything OpenCrate does, and how to use it.</p>
+    </div>
+  </section>
+  <section style="padding-top:8px">
+    <div class="wrap doc-layout">
+      <details class="doc-nav" open><summary>Contents</summary><nav><a class="l2" href="#installing">Installing</a><a class="l3" href="#updating-opencrate">Updating OpenCrate</a><a class="l2" href="#how-opencrate-keeps-your-library-safe">How OpenCrate keeps your library safe</a><a class="l2" href="#getting-started">Getting started</a><a class="l2" href="#library-browsing-your-tracks">Library: browsing your tracks</a><a class="l3" href="#playing-tracks">Playing tracks</a><a class="l2" href="#sync-rekordbox-to-engine-dj">Sync: Rekordbox to Engine DJ</a><a class="l3" href="#syncing-into-traktor">Syncing into Traktor</a><a class="l3" href="#exporting-to-a-usb-stick">Exporting to a USB stick</a><a class="l3" href="#importing-libraries-on-this-computer-into-opencrate">Importing libraries on this computer into OpenCrate</a><a class="l3" href="#importing-from-a-usb-stick">Importing from a USB stick</a><a class="l3" href="#choosing-a-songs-cues-and-grid">Choosing a song's cues and grid</a><a class="l3" href="#merging-duplicate-songs">Merging duplicate songs</a><a class="l3" href="#saving-cue-and-grid-edits">Saving cue and grid edits</a><a class="l2" href="#tidy-cleaning-up-your-library">Tidy: cleaning up your library</a><a class="l3" href="#smart-fixes">Smart fixes</a><a class="l3" href="#genres-and-artists">Genres and Artists</a><a class="l3" href="#artwork">Artwork</a><a class="l3" href="#health">Health</a><a class="l3" href="#duplicate-files">Duplicate files</a><a class="l3" href="#moved-files">Moved files</a><a class="l3" href="#tag-lookup">Tag lookup</a><a class="l3" href="#usb-stick">USB stick</a><a class="l2" href="#remote-library-players-browse-opencrate-over-the-network">Remote library: players browse OpenCrate over the network</a><a class="l2" href="#convert-changing-audio-formats">Convert: changing audio formats</a><a class="l2" href="#player-preferences-settings-on-a-usb-stick">Player Preferences: settings on a USB stick</a><a class="l3" href="#engine-dj-profile">Engine DJ profile</a><a class="l2" href="#backups-undoing-changes">Backups: undoing changes</a><a class="l3" href="#libraries">Libraries</a><a class="l3" href="#tag-changes">Tag changes</a><a class="l2" href="#cloud-backup">Cloud backup</a><a class="l3" href="#without-the-services-app">Without the service's app</a><a class="l2" href="#settings">Settings</a><a class="l2" href="#battery">Battery</a><a class="l2" href="#the-status-bar">The status bar</a><a class="l2" href="#not-in-opencrate-yet">Not in OpenCrate yet</a><a class="l2" href="#reporting-problems">Reporting problems</a></nav></details>
+      <article class="prose doc">
+<p>OpenCrate (formerly Krate) is a DJ library manager for macOS and Windows. It reads your
+<strong>Rekordbox</strong> and <strong>Engine DJ</strong> libraries, syncs playlists, cues and
+beatgrids from Rekordbox to Engine DJ, and cleans up messy track info and
+files so they work on every player.</p>
+<blockquote>
+<p><strong>Alpha version.</strong> OpenCrate is early software. It backs up your libraries
+before every change, but please keep your own backups as well, and tell
+us about anything that looks wrong.</p>
+</blockquote>
+<h2 id="installing">Installing</h2>
+<p>Download the file for your computer from the
+<a href="download.html">releases page</a>:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Your computer</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mac with Apple Silicon (M1 or newer)</td>
+<td><code>OpenCrate_…_aarch64.dmg</code></td>
+</tr>
+<tr>
+<td>Mac with an Intel processor</td>
+<td><code>OpenCrate_…_x64.dmg</code></td>
+</tr>
+<tr>
+<td>Windows</td>
+<td><code>OpenCrate_…_x64-setup.exe</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Not sure which Mac you have? Apple menu → <strong>About This Mac</strong>: "Chip: Apple
+M…" means Apple Silicon, "Processor: Intel" means Intel.</p>
+<p>These builds aren't signed yet, so the first launch needs one extra step:</p>
+<ul>
+<li>
+<strong>macOS:</strong> open the <code>.dmg</code> and drag <strong>OpenCrate</strong> into <strong>Applications</strong>. If
+macOS says OpenCrate can't be opened, go to <strong>System Settings → Privacy &amp;
+Security</strong>, scroll down and click <strong>Open Anyway</strong>. (Or right-click OpenCrate
+in Applications → <strong>Open</strong>.) If macOS instead says OpenCrate "is damaged",
+open <strong>Terminal</strong> and run <code>xattr -cr /Applications/OpenCrate.app</code>, then open
+OpenCrate again.</li>
+<li>
+<strong>Windows:</strong> run the installer. If SmartScreen warns about an unknown
+app, click <strong>More info → Run anyway</strong>.</li>
+</ul>
+<h3 id="updating-opencrate">Updating OpenCrate</h3>
+<p>OpenCrate updates itself. When a new version is out, a blue banner at the top
+offers it: <strong>Download update</strong>, then <strong>Restart and update</strong>. Or choose
+<strong>Skip this version</strong> or <strong>Later</strong>. <strong>See what's new</strong> in the banner shows
+what changed in that version before you install it; the pop-up links to
+the release on GitHub. After updating, a small banner says so, again with
+<strong>See what's new</strong> (any time later: Settings → About → <strong>What's new in
+this version</strong>). Updates are signed, and OpenCrate only
+installs updates that come from OpenCrate's own releases. OpenCrate never restarts
+by itself, and you can't restart while it's writing to a library. How OpenCrate
+handles updates is set in <a href="#settings">Settings</a>.</p>
+<p>(Keep OpenCrate in your Applications folder on a Mac; updates can't replace a
+copy that's still on the disk image.)</p>
+<h2 id="how-opencrate-keeps-your-library-safe">How OpenCrate keeps your library safe</h2>
+<ul>
+<li>
+<strong>Reading never changes anything.</strong> OpenCrate reads your DJ libraries from a
+copy and never modifies them just by looking.</li>
+<li>
+<strong>Backups before every write.</strong> Before OpenCrate changes a DJ library
+(syncing, Tidy, restoring), it makes a backup and checks that the backup
+is complete. Before it changes an audio file's tags, it backs up that
+file's tags and artwork (or the whole file, see <a href="#settings">Settings</a>).</li>
+<li>
+<strong>Only while the DJ app is closed.</strong> OpenCrate won't change Rekordbox's,
+Engine DJ's or Traktor's library while that app is open. The
+<a href="#the-status-bar">status bar</a> shows when Rekordbox or Engine DJ is open.</li>
+<li>
+<strong>Checked after writing.</strong> After writing to a library, OpenCrate checks the
+database is intact and the values read back correctly. If not, it puts
+the backup back automatically.</li>
+<li>
+<strong>It warns before quitting mid-task.</strong> Closing the window or pressing
+Cmd+Q while a sync, backup, copy or other change is running asks first.
+Quitting from the Dock or logging out can't be stopped, so let OpenCrate
+finish before you do that.</li>
+<li>
+<strong>Your music is never deleted or re-encoded.</strong> OpenCrate only edits tags
+(title, artist, …); the audio itself is never touched.</li>
+<li>
+<strong>Everything can be undone</strong> from the <a href="#backups-undoing-changes">Backups</a>
+tab.</li>
+</ul>
+<h2 id="getting-started">Getting started</h2>
+<p>The very first time you open OpenCrate (a new install with nothing in it), a
+short <strong>setup</strong> walks you through ten choices. Each has a default or a
+recommended pick already selected, every step can be left as it is, and <strong>Skip
+setup</strong> closes it at any time:</p>
+<ol>
+<li>
+<strong>Your libraries:</strong> <em>OpenCrate is my main library</em> (the recommended pick:
+changes in OpenCrate, Rekordbox and Engine DJ are passed on to each other,
+and Tidy works on everything without asking which library) or <em>Keep my DJ
+apps separate</em> (you sync by hand).</li>
+<li>
+<strong>Safety:</strong> keep a copy of a file's <strong>tags and artwork</strong> before OpenCrate
+changes it (recommended), or the <strong>whole file</strong>.</li>
+<li>
+<strong>Cues and beatgrids:</strong> whose to use when Rekordbox, Engine DJ and a stick
+differ for the same song.</li>
+<li>
+<strong>Analysis:</strong> whether new songs are analysed by themselves, the BPM range,
+and how keys are shown (sharps, flats, Open Key or Camelot).</li>
+<li>
+<strong>Player:</strong> one or two decks, whether the player is open at the start, and
+knobs or kill buttons for the EQ.</li>
+<li>
+<strong>Conversion:</strong> the default format for <strong>Convert to …</strong>, and whether new
+songs are converted when they are added (off at first).</li>
+<li>
+<strong>Cloud backup:</strong> none (as it starts), a folder, a cloud service or your
+own server, what to back up, and whether to do it automatically. A server's
+details are filled in later, in Settings → Cloud. See
+<a href="#cloud-backup">Cloud backup</a>.</li>
+<li>
+<strong>Theme:</strong> light, dark, another look, or <strong>Match OS theme</strong>.</li>
+<li>
+<strong>Track list size:</strong> how big the text and rows in the track list are,
+with a preview.</li>
+<li>
+<strong>Updates:</strong> install them automatically, tell you, or don't check.</li>
+</ol>
+<p>Everything you pick is a default you can change later in Settings. Settings →
+General → <strong>Run setup again</strong> shows the same steps with your current choices.
+Existing installs never get the setup by themselves.</p>
+<p>Then OpenCrate looks for your libraries in their usual
+places:</p>
+<ul>
+<li>
+<strong>Rekordbox</strong> (6 and 7): your Rekordbox library on this computer.</li>
+<li>
+<strong>Engine DJ</strong>: the <code>Engine Library</code> folder in your Music folder.</li>
+<li>
+<strong>Traktor</strong>: the <code>collection.nml</code> of your newest Traktor version, in
+Documents → Native Instruments.</li>
+</ul>
+<p>Pick a library in the dropdown and click <strong>Import</strong> (later on, both are at the
+top of the window). The libraries OpenCrate found are listed first. Below them
+you can pick a <strong>Rekordbox XML</strong> export, a <strong>Traktor collection</strong> file or an
+Engine Library folder somewhere else (for example on a USB drive).</p>
+<p><strong>Traktor:</strong> pick <strong>Traktor collection</strong>, or <strong>Traktor collection file…</strong> to
+choose a <code>collection.nml</code> yourself (the file window opens in your Traktor
+folder). Quit Traktor
+first, or copy the file, so you read a finished one. OpenCrate brings in
+the tracks with their title, artist, album, genre, label, comment, remixer,
+rating, play count, BPM, key, beatgrid, cues, loops and your playlists and
+folders. Traktor has no memory cues, so every cue without a pad number comes in as a
+memory cue; its fade and load markers are skipped unless they are on a pad. Cue colours come in
+when Traktor 4 saved them. OpenCrate reads the collection again by itself
+when it has changed (after a sync into Traktor, or after you've used
+Traktor and come back to OpenCrate). Importing never changes the file; only
+<a href="#syncing-into-traktor">Syncing into Traktor</a> does. Some MP3s (with a Lavc or Lavf header, as FFmpeg makes them) are timed 26 ms later by Traktor;
+OpenCrate corrects for that when it plays them. Fade-in, fade-out and load
+cues on a pad come in as hot cues named after their type.</p>
+<p>You can import several libraries; pick one in the sidebar. Imported
+libraries update themselves: every time OpenCrate starts, when you switch
+back to OpenCrate's window, and after a sync, Tidy or restore, it re-reads
+any library that changed.</p>
+<p>Each time OpenCrate starts, it also looks for DJ libraries on this computer
+that aren't in OpenCrate yet. If it finds one, a banner at the top offers to
+add it (with several, tick the ones you want). <strong>Not now</strong> asks again next
+time; tick <strong>Don't ask again</strong> to stop being asked about it. You can undo
+that in Settings → General.</p>
+<h2 id="library-browsing-your-tracks">Library: browsing your tracks</h2>
+<ul>
+<li>The <strong>sidebar</strong> lists your imported libraries and their playlists and
+folders. The small number in front of a playlist is how many tracks it
+has. Click a playlist to show its tracks; click the library name for all
+tracks.</li>
+<li>
+<strong>OpenCrate's own library</strong> is always at the top of the sidebar, even
+before you import anything. It's where music comes in without Rekordbox
+or Engine DJ. Click the <strong>+</strong> on its row (or right-click it) for <strong>New
+playlist…</strong>, <strong>New folder…</strong>, <strong>Add files…</strong> (songs), <strong>Add folder…</strong>
+(everything inside, any depth) and <strong>Add folder as playlist…</strong> (also
+makes a playlist named after each folder). Right-click one of its
+playlists (or click its <strong>+</strong>) for <strong>Add files here…</strong> and <strong>Add folder
+here…</strong>, which put the music into that playlist (and into the library,
+if it isn't there yet), <strong>Rename…</strong> and <strong>Delete playlist…</strong>.
+You can also drag tracks from your Rekordbox or Engine DJ library onto
+one of its playlists (the track is copied into OpenCrate's library,
+without its cues and grid). Inside OpenCrate's library you can drag tracks onto its playlists,
+remove them from a playlist (<strong>Remove from playlist</strong>, ⌫) and drag them
+to reorder, as in your DJ libraries. To take a track out of OpenCrate
+altogether, select it in the library and press ⌫ (or right-click →
+<strong>Remove from library</strong>); OpenCrate asks first. It also leaves every
+OpenCrate playlist; the music file on your disk is never deleted.
+MP3, M4A, WAV, AIFF and FLAC files
+are added; title, artist, album, genre, year, length and bitrate are
+read from the file's tags (a file with unreadable tags still appears,
+named after the file). The files themselves are never changed or moved,
+and a song that's already in OpenCrate's library isn't added twice.
+Removing the library with <strong>×</strong> deletes only its list (tracks and
+playlists), not your music. Add music with the <strong>+</strong> menu (or a
+playlist's <strong>+</strong>), or drag files and folders in from Finder or Explorer
+(folders become playlists). Drop them on an OpenCrate playlist or on
+the OpenCrate library in the sidebar (the row lights up), or anywhere
+else to add them to the playlist that's open. Tracks in OpenCrate's
+library are <strong>analysed in the background</strong>, one at a time (the status
+bar shows "Analysing 3 of 12", with an <strong>✕</strong> to stop it after the
+track in progress; tracks left over stay unanalysed until you pick
+Analyze; Settings → Analysis can turn automatic analysis off): OpenCrate listens to each track and
+fills in its tempo, a beatgrid (one steady grid, with the bars
+marked) and its musical key (only where the file has no key of its
+own; a key from the file's tags is never replaced) and the small
+waveform shown behind its title in the track list. Right-click a
+track → <strong>Analyze</strong> to do it again. It's an estimate: check the grid
+in the player, and fix it there if it's off. The key is an estimate
+too: it matches Rekordbox's on about six tracks in ten, and when it
+differs it is often a fifth or a relative key away, so check it by
+ear.
+Tracks from your Rekordbox or Engine DJ library that you drag into an
+OpenCrate playlist are copied with their details, not their cues and
+grids. Sending OpenCrate's tracks on to Rekordbox, Engine DJ or a USB
+stick comes next.</li>
+<li>
+<strong>Devices:</strong> a plugged-in USB stick with a Rekordbox export or an Engine
+DJ library shows under <strong>Devices</strong> in the sidebar, with its free space
+and an <strong>⏏</strong> button to eject it. Browse its libraries like any other.
+As in Rekordbox, a stick's two Rekordbox databases are listed
+separately: <strong>Rekordbox OneLibrary</strong> (read by newer players) and
+<strong>Rekordbox Device Library</strong> (the older format, read by CDJ-2000 style
+players), next to its <strong>Engine DJ</strong> library. They can differ (Rekordbox 7
+sometimes leaves playlists out of the older one), so you can see what
+each player will find. Sticks are read-only here (change
+your library on the computer, then export); to bring a stick's playlists
+into your library, see <a href="#importing-from-a-usb-stick">Importing from a USB stick</a>.
+A stick leaves the sidebar when it's ejected or unplugged.
+<strong>Adding a stick's tracks to one of OpenCrate's own playlists</strong> (drag
+them there, or Add to playlist) <strong>copies their audio files</strong> into your
+import folder (Settings → General → Music from USB sticks; by default an
+<code>OpenCrate</code> folder inside your Music folder), so they're still yours when
+the stick is unplugged. A file with the same name and size is reused, a
+different file with the same name is kept next to it, and nothing is
+overwritten. Tracks that are already on your computer are never copied or
+moved: they stay where they are.</li>
+<li>
+<strong>Selecting tracks:</strong> click a track to select it, <strong>⌘-click</strong> (Ctrl-click
+on Windows) to add or remove one, <strong>Shift-click</strong> to select everything
+between it and the last one you clicked, <strong>⌘A</strong> (Ctrl+A) to select
+every track in the list. Ratings keys, <strong>Remove from
+playlist</strong>, dragging onto a playlist and dragging to reorder work on all
+selected tracks.</li>
+<li>
+<strong>Played tracks:</strong> a track you've played in OpenCrate's player shows in
+green in the track list (amber in the Winamp theme), wherever it
+appears, until you quit OpenCrate.</li>
+<li>The <strong>search</strong> box filters by title, artist, album, genre, label and comment.</li>
+<li>Click a <strong>column header</strong> to sort. Drag a header to move its column,
+and drag a header's right edge to make the column wider or narrower
+(double-click the edge for the standard width). <strong>Right-click the
+headers</strong> to show or hide columns (a ✓ marks the ones shown; Title is
+always shown), or choose <strong>Reset columns</strong> to go back to the standard
+layout.</li>
+<li>
+<strong>Rating:</strong> click a star to rate a track (click the same star again to
+clear it), or select a track and press <strong>1</strong>–<strong>5</strong> (<strong>0</strong> clears). The
+rating is saved into the library you're viewing (backed up first;
+ratings you set quickly one after another are saved together), and
+that app must be closed. Your other libraries get it when you sync, or
+straight away if the library you're viewing is the <strong>primary library</strong>
+(Settings → Sync). In OpenCrate's own library the rating is kept in
+OpenCrate (no DJ app is involved, so nothing needs to be closed); it isn't
+passed on to Rekordbox or Engine DJ yet.</li>
+<li>
+<strong>Playlists</strong> (Rekordbox's own library and Engine DJ): hover over a
+library, folder or playlist in the sidebar and click <strong>+</strong> for <strong>New
+playlist…</strong> or <strong>New folder…</strong> (in a library or folder it goes inside;
+next to a playlist it goes right below it, in Rekordbox; Engine DJ adds
+it at the end). Right-click a playlist or folder to <strong>Rename…</strong> or
+<strong>Delete…</strong> it (its tracks stay in the collection). Drag tracks from the
+list onto a playlist to add them, or right-click a track and choose
+<strong>Add to playlist ▸</strong> (folders open as submenus; tracks a playlist
+already has aren't added twice). The first entry there, <strong>New playlist from
+track…</strong> (or <strong>from N tracks…</strong> with several selected), asks for a name and
+makes a new playlist in this library with those tracks in it; inside a playlist, right-click a track
+for <strong>Remove from playlist</strong>. Both work on all selected tracks. <strong>Drag to reorganise:</strong> drag a playlist
+or folder onto a playlist to put it right below, onto a folder to put
+it inside, or onto the library name to put it at the top; inside a
+playlist sorted by <strong>#</strong>, drag a track up or down to move it. <strong>Delete</strong>
+(or Backspace) removes the selected tracks from the playlist, or deletes
+the selected playlist in the sidebar, after asking; <strong>⌘-Delete</strong>
+(Ctrl-Delete on Windows) does it at once, as in Rekordbox (drop it in the empty space below the list to move it to the end). Changes are saved into that library
+(backed up first; the app must be closed), and into your other
+libraries too if it's the primary library (Settings → Sync). Edits
+show at once and are saved in the background, in order; if one can't be
+saved (e.g. the app is open), OpenCrate says so and puts the playlists back
+as they are in the library.</li>
+<li>
+<strong>Editing a track's info:</strong> click a track to select it, then click a text cell of it again (title, artist, album, genre, label, comment or year) to edit it right in the list: <strong>Enter</strong> saves, <strong>Esc</strong> cancels. Or right-click a track → <strong>Edit info…</strong> to
+change its title, artist, album, genre, label, remixer, year or comment.
+Select several tracks first to set a field on all of them at once; a field
+you don't touch keeps each track's own value ("Multiple values" shows
+where they differ). The change is written into the audio file's tags, into
+Engine DJ's library and (if Settings allow it) Rekordbox's for the tracks
+they have, and into OpenCrate's own library. Each file and library is
+backed up first, and <strong>Backups</strong> can undo it. Rekordbox and Engine DJ must
+be closed. Songs from a USB stick, a Rekordbox XML export or a Traktor collection can't be
+edited (they're copies): edit the song on this computer, then export again.</li>
+<li>
+<strong>Your own tags:</strong> right-click one or more tracks → <strong>Tags ▸</strong> to tick
+the tags they should have (a dash means only some of the selected songs
+have it), or <strong>New tag…</strong> to make one and put it on them. A tag belongs to
+the <em>song</em> (the audio file), so it shows in Rekordbox, Engine DJ and
+OpenCrate's own library alike, and stays when you read a library in again.
+Type <strong>#tagname</strong> in the search box to find the songs with a tag (spaces in
+a tag's name are written as <code>-</code>, and the start of a name is enough, so
+<code>#warm</code> finds "Warm up"). Rename or delete tags in <strong>Settings → Tags</strong>;
+deleting a tag never touches songs or files. The <strong>Tags</strong> column is hidden
+at first (right-click the headers). Tags live in OpenCrate only: they aren't
+written into Rekordbox, Engine DJ or the audio files. When OpenCrate itself
+converts or relinks a song (Convert, Tidy → Files → Moved files, and their undo), its
+tags follow the new file; if you move a file yourself outside OpenCrate, the
+tags stay with the old place. The <strong>Edit info…</strong> dialog also has a <strong>Tags</strong>
+row (chips with an ✕, and a box to add more); tag changes there are saved at
+once, not with the dialog's Save button.</li>
+<li>
+<strong>Smart playlists:</strong> right-click a library in the sidebar → <strong>New smart
+playlist…</strong>. A smart playlist is a set of rules that fills itself: pick
+<strong>all</strong> or <strong>any</strong> of the rules, then add rules such as <em>tag has Warm up</em>,
+<em>BPM between 120 and 126</em>, <em>key is compatible with 8A</em>, <em>rating at least 4
+stars</em>, <em>genre contains house</em>, <em>added in the last 30 days</em> or <em>is in
+playlist …</em>. "N songs match" updates while you edit, and genre, artist, album and
+label rules suggest the values your library has. The sidebar shows how many
+songs each smart playlist holds. It shows the songs of
+that library that match <strong>right now</strong> (a copy is never stored), marked with
+a ⚙ in the sidebar. Right-click it to edit the rules, rename or delete it
+(deleting only removes the rules). You can't drop songs into a smart
+playlist; to keep a fixed copy, select its songs and use <strong>New playlist from
+selection</strong>. Smart playlists live in OpenCrate only: they aren't written to
+Rekordbox or Engine DJ.</li>
+<li>
+<strong>Format</strong> shows the file type (MP3, AIFF, WAV, FLAC, …). <strong>Bitrate</strong>,
+<strong>Label</strong>, <strong>Comment</strong> and <strong>Tags</strong> are hidden at first; turn them on with a right-click on the
+headers.</li>
+<li>Drag the <strong>sidebar's right edge</strong> to make it wider or narrower; drag it
+far to the left, or click <strong>‹</strong> next to "Libraries", to hide it. Click
+the thin strip with <strong>›</strong> to bring it back. OpenCrate remembers the layout.</li>
+<li>A faint <strong>waveform</strong> behind each title shows the track's shape at a
+glance (from Rekordbox's or Engine DJ's own analysis; tracks that haven't
+been analysed show none).</li>
+<li>
+<strong>Album art</strong> has its own column at the left: the cover embedded in the
+audio file, read when the row comes into view (tracks without one show an
+empty square). Decks show the cover next to the track title; hover over
+it to see it bigger. Settings → Appearance → <strong>Show album art</strong> turns
+covers off everywhere.</li>
+</ul>
+<h3 id="playing-tracks">Playing tracks</h3>
+<p>Load a track into a deck at the bottom of the window by:</p>
+<ul>
+<li>
+<strong>dragging</strong> it from the track list onto a deck (its waveform or its
+controls),</li>
+<li>
+<strong>right-clicking</strong> it and choosing <strong>Load to Deck A</strong> or <strong>Load to
+Deck B</strong> (Deck B switches the player to two decks), or</li>
+<li>
+<strong>double-clicking</strong> it (deck A, or deck B while A is playing).</li>
+</ul>
+<p>If the deck is playing, OpenCrate asks before replacing its track. Playback
+keeps going while you switch tabs.</p>
+<p>Click <strong>Player</strong> (top left of the player area) to minimize it to one line,
+and again to open it. Minimized, each loaded deck shows ▶ / ❚❚, its title,
+the time and a thin overview of the track (click to jump; you can drop
+tracks on it too); with nothing loaded the line stays empty. Settings →
+Player &amp; mixer chooses how the player starts and whether it minimizes on
+other screens.</p>
+<p>Choose the player at the top right of the player area:</p>
+<ul>
+<li>
+<strong>1 deck:</strong> the big waveform with all of the deck's controls in one row
+below (it wraps onto a second row in a narrow window).</li>
+<li>
+<strong>2 decks:</strong> both decks' waveforms stacked on top of each other (A above
+B, like Rekordbox), with the two decks' controls side by side below.
+<strong>Load selected</strong> loads the track selected in the list into that deck.
+Switching back to 1 deck while deck B plays asks first, then stops
+deck B.</li>
+</ul>
+<p>On a deck:</p>
+<ul>
+<li>
+<strong>Waveform:</strong> scrolls past the white playhead in the middle. Bar lines
+are bright, beats are short ticks. Hot cues show as coloured flags with
+their letter, memory cues as red triangles at the bottom, saved loops as
+shaded areas, the cue point as an orange triangle. The zoom control in
+its top right corner shows how many seconds are on screen; the
+magnifier with <strong>+</strong> zooms in, the one with <strong>−</strong> zooms out.</li>
+<li>
+<strong>Scratching:</strong> hold the waveform and drag. The track follows your hand
+like a record, forwards and backwards; let go and it plays on (if it was
+playing). A click without dragging jumps to that spot.</li>
+<li>
+<strong>Overview:</strong> the whole track below; click to jump.</li>
+<li>
+<strong>CUE</strong> works like on a CDJ: while playing, it jumps back to the cue
+point and stops. Stopped at the cue point, <strong>hold</strong> CUE to play from it;
+release to jump back. Press ▶ while holding CUE to keep playing. Stopped
+anywhere else, CUE sets the cue point there. A loaded track starts at its
+first memory cue; if it has none, where the sound starts (snapped to the
+nearest beat), like Rekordbox's auto cue.</li>
+<li>
+<strong>▶ / ❚❚:</strong> play and pause.</li>
+<li>
+<strong>Hot cues A–H:</strong> the thin bars at the top of each deck's controls. A
+bar lights in the cue's colour (with its name, if it has one) when the
+track has that hot cue; click it to jump there and play. Click an empty
+bar to set that hot cue where the deck is. Right-click a hot cue to delete
+it, move it to where the deck is, change its colour, or name it.</li>
+<li>
+<strong>◁ MEMORY ▷:</strong> <strong>MEMORY</strong> stores a memory cue where the deck is (when
+stopped, that spot also becomes the cue point). If there's already a
+memory cue there, it goes to it instead of adding a second one. ◁ and ▷
+jump to the previous or next memory cue and make it the cue point.
+Parked on a memory cue, the button reads <strong>DELETE</strong> and removes it.</li>
+<li>
+<strong>Loops (IN · OUT · RELOOP · ½ · 4 · ×2):</strong> <strong>IN</strong> marks where a loop
+starts, <strong>OUT</strong> loops from there to where the deck is now (while looping,
+OUT moves the loop's end). <strong>EXIT</strong> leaves a playing loop and plays on;
+<strong>RELOOP</strong> goes back to its start and loops again. The number is the auto
+loop: click it to loop that many beats from here (click again to leave
+the loop); <strong>½</strong> and <strong>×2</strong> halve or double the playing loop, or pick a
+smaller or bigger auto loop (1/4 to 32 beats). The loop shows as a green
+area on the waveform and the overview (grey once you've left it). Loops
+stay seamless with Master Tempo on. Jumping somewhere outside the loop
+leaves it.</li>
+<li>
+<strong>Q (quantize):</strong> new hot cues, memory cues and loop points snap to the
+nearest beat, and jumping to a hot cue while playing keeps the beat (it
+lands as far past the cue as the deck was past its beat). OpenCrate
+remembers the setting.</li>
+<li>
+<strong>CUES:</strong> the track's cues and saved loops in time order (the number is
+how many it has): hot cues A–H, memory cues (<strong>MEM</strong>) and loops with
+their length. Click one to go there (stopped, it becomes the cue point; a
+loop starts looping). Type in the name field to name it (Enter saves,
+Esc cancels), click the colour square to change the colour, × deletes
+it. <strong>Save loop</strong> keeps the deck's current loop with the track. Loops
+from Rekordbox show the hot cue pad they sit on (<strong>A ⟳</strong>), Engine's their
+loop pad (<strong>L1</strong>–<strong>L8</strong>). <strong>Done</strong> closes the list.</li>
+<li>
+<strong>GRID:</strong> beatgrid tools, shown instead of the mixing tools: <strong>‹ ›</strong> move
+the grid 1 ms earlier or later (<strong>« »</strong> 10 ms), <strong>Beat 1 here</strong> makes the
+playhead the first beat of a bar, and the tempo box sets the grid's BPM
+(type a value and press Enter, or use − / + for 0.01 BPM, <strong>½</strong> / <strong>×2</strong>).
+Changing the tempo makes the grid steady, keeping the beat nearest the
+playhead in place. Sync and the phase meter follow the edited grid.
+<strong>Done</strong> goes back to the mixing tools.</li>
+<li>
+<strong>EDITED:</strong> appears while a track's changed cues, loops or grid aren't
+in your DJ library yet (they're saved into it on their own; see
+<a href="#saving-cue-and-grid-edits">Saving cue and grid edits</a>). Click it to go
+back to the library's own cues, loops or grid.</li>
+<li>
+<strong>Channel strip:</strong> beside each deck, like a mixer's channel. With two
+decks the strips sit next to each other in the middle.
+<ul>
+<li>
+<strong>GAIN:</strong> makes the track louder or quieter (up to 12 dB either way)
+before the volume fader, to even out loud and quiet tracks. Drag up or
+down, double-click to reset. It stays put when you load another track.</li>
+<li>
+<strong>Level meter:</strong> how loud the deck is after gain and EQ. It moves even
+with the fader down, so you can match a track before bringing it in. The
+line holds the highest point it just reached; the red light at the top
+means a peak went over 0 dB, so turn the gain down.</li>
+<li>
+<strong>Peak in dB:</strong> the number above the meter is the highest peak just
+played. 0 dB is full scale; over it the number turns red. With the EQ
+centred and no gain, a track never reads over 0. Settings → Player &amp; mixer → <strong>Level
+meters</strong> turns it off.</li>
+<li>
+<strong>Limiter:</strong> when the decks together would be too loud, OpenCrate turns
+the output down for a moment instead of letting it distort. On by
+default; Settings → Audio → <strong>Limiter</strong>.</li>
+<li>
+<strong>Volume fader:</strong> drag it (hold Shift for fine steps), scroll, or use
+the arrow keys.</li>
+</ul>
+</li>
+<li>
+<strong>EQ:</strong> the bands of the mixer chosen in Settings →
+Player &amp; mixer, highs on the left. As knobs: drag up or down (hold Shift
+for fine steps), or scroll; double-click puts a knob back in the centre.
+As kill buttons: a lit button cuts its band. Bands that fully kill on the
+real mixer go silent when turned all the way left; the others stop at the
+mixer's cut (for example −26 dB on Pioneer mixers). The ring lights blue
+while a band is cut and red while it's boosted.</li>
+</ul>
+<p>Below that, the beatmatching tools:</p>
+<ul>
+<li>
+<strong>SLOW / FAST (pitch bend):</strong> hold to slow the deck down or speed it up
+by 4 %, to push it into time with the other deck.</li>
+<li>
+<strong>Tempo fader:</strong> drag the fader cap (or anywhere along the fader; hold
+Shift for fine steps), scroll, or use the arrow keys. It clicks into
+place at 0 %, where the green light above the middle comes on;
+double-click to go back to 0 %. The percentage shows underneath.
+<strong>±8%</strong> next to it switches the range (±8, ±16, ±50 %). The BPM in the
+deck's top row shows the tempo it plays at now.</li>
+<li>
+<strong>MT (Master Tempo):</strong> keylock. With it on, changing the tempo keeps the
+key; with it off, the key rises and falls with the tempo like a record.</li>
+<li>
+<strong>Key:</strong> the key the track sounds in now. <strong>−</strong> and <strong>+</strong> shift it by a
+semitone; click the shifted key to reset it. OpenCrate shows keys the way
+your library writes them (Am, 8A or 1m).</li>
+</ul>
+<p>With 2 decks you also get:</p>
+<ul>
+<li>
+<strong>SYNC:</strong> match the master deck's tempo and lock onto its beats. The
+deck jumps onto the master's beat when it starts (or when you press SYNC
+while both play) and then stays locked. Its tempo fader follows the
+master. Nudging a synced deck moves it off the beat; sync keeps the
+offset you chose, useful when a beatgrid is slightly off. Tracks at half
+or double the tempo (70 against 140 BPM) sync too.</li>
+<li>
+<strong>MASTER:</strong> the deck that synced decks follow (lit orange). The first
+deck you load becomes the master; pressing SYNC with no master makes the
+other deck the master. Loading a new track into the master deck passes
+the master to the other deck (if it's synced or playing), so that deck
+keeps its tempo, as on CDJs.</li>
+<li>
+<strong>Phase meter</strong> (the small bar next to MASTER): where this deck's beat
+falls against the master's. The dot sits in the middle (and turns green)
+when the beats line up; left means behind, right means ahead. It works
+without SYNC too, for beatmatching by hand.</li>
+<li>
+<strong>KEY SYNC:</strong> shifts the deck's key to fit the master's, either the same
+key or its relative major/minor (the same Camelot number), by the
+smallest step. It turns Master Tempo on.</li>
+</ul>
+<p>Sync and the phase meter need a beatgrid on both tracks. In 2 decks, the
+waveforms scroll at real time: two decks at the same BPM show their beats
+the same distance apart, so you can see whether they line up.</p>
+<p>Cue points and beatgrids come from the library the track belongs to, and
+line up with the audio for both Rekordbox and Engine DJ libraries.</p>
+<h2 id="sync-rekordbox-to-engine-dj">Sync: Rekordbox to Engine DJ</h2>
+<p>Sync copies your Rekordbox playlists, tracks, cue points, loops and
+beatgrids into Engine DJ, so you can play the same library on Denon
+gear.</p>
+<p>Sync has two parts, switched at the top: <strong>Libraries</strong> (described here)
+and <strong>USB stick</strong> (see below). Cue and grid edits from OpenCrate's player
+don't need a sync: they're saved into your libraries on their own.</p>
+<ol>
+<li>
+<strong>From:</strong> your Rekordbox library (or a Rekordbox XML export), your
+Traktor collection, or
+<strong>OpenCrate</strong>'s own library (its songs, playlists, and the cues, loops
+and grids each song uses). <strong>To:</strong> your Engine DJ library (or
+<a href="#syncing-into-traktor">Traktor</a>). OpenCrate
+finds both automatically; use <strong>Change…</strong> to pick another location.
+From OpenCrate you can also choose <strong>Rekordbox</strong> as the target: songs
+Rekordbox doesn't have are added (with their tags and rating, not
+analysed: analyse them in Rekordbox for BPM, grid and waveform) and
+OpenCrate's playlists are merged in. <strong>Merge</strong> only adds; <strong>Rewrite</strong>
+makes Rekordbox's playlists match OpenCrate's exactly (playlists, folders
+and entries OpenCrate lacks are removed; songs stay). The cue options
+below don't apply, and the whole library is synced. Rekordbox
+must be closed. Playlist changes you make later reach Rekordbox by
+themselves (Settings → Sync → Passing changes on); with <strong>Mirror
+deletions too</strong> switched on there, playlists and folders you delete in
+OpenCrate are deleted in Rekordbox and Engine DJ as well.</li>
+<li>
+<strong>What:</strong> the <strong>full library</strong>, or only the <strong>playlists</strong> you tick.</li>
+<li>
+<strong>Mode:</strong>
+<ul>
+<li>
+<strong>Merge</strong> (recommended) adds what's missing and never removes anything
+from Engine DJ.</li>
+<li>
+<strong>Rewrite</strong> makes Engine DJ's playlists match Rekordbox exactly:
+playlists and entries that aren't in Rekordbox are <strong>removed</strong>.</li>
+</ul>
+</li>
+<li>
+<strong>Cues &amp; beatgrids:</strong>
+<ul>
+<li>
+<strong>Cues:</strong> hot cues, memory cues, or both. Engine DJ has no memory cues,
+so they go into free hot cue slots.</li>
+<li>
+<strong>Overwrite cues &amp; beatgrids on tracks Engine already has:</strong> off by
+default, so cue points you set in Engine DJ are kept and only empty
+slots are filled.</li>
+<li>
+<strong>Keep duplicate cues:</strong> keep cues at the same position as an existing
+one.</li>
+<li>
+<strong>Lock beatgrids</strong> so Engine DJ keeps your grids.
+Songs OpenCrate adds also get Engine DJ's overview waveform and count as
+analysed, so Engine DJ (and Denon players) don't analyse them again. Songs
+already in Engine DJ that lack one get it too; the preview says how many.
+The waveform is OpenCrate's own rendering, close to Engine DJ's.</li>
+</ul>
+</li>
+<li>Click <strong>Preview changes</strong>. OpenCrate lists exactly which tracks and
+playlists will be added, changed or removed. Nothing has been written
+yet.</li>
+<li>The same button now says <strong>Sync now</strong>, in another colour: click it to write.
+Until you do, nothing is changed. Engine DJ must be closed.</li>
+</ol>
+<p>Cue points line up exactly between the apps, including the small timing
+difference Rekordbox and Engine DJ have with some MP3 files.</p>
+<p><strong>Syncing again.</strong> OpenCrate remembers what both libraries held after each
+sync, so the next one knows what you changed where since then (track
+info, ratings, cues, loops and beatgrids), and applies it without asking:</p>
+<ul>
+<li>Changed in <strong>Rekordbox</strong>: copied to Engine DJ, even in Merge mode (it's
+an edit, not a gap to fill). The track list says what changed, e.g.
+"info rating".</li>
+<li>Changed in <strong>Engine DJ</strong>: with <strong>Two-way</strong> ticked (the default when
+syncing from Rekordbox's library), copied back into Rekordbox: track
+info, ratings, hot cues, loops and beatgrids. Only the fields you changed
+are written; Rekordbox's memory cues and memory loops stay. Engine DJ's
+loops become hot loops on the same pad in Rekordbox (a loop on a pad
+that already holds a hot cue becomes a memory loop there). Rekordbox is
+backed up first and must be closed.</li>
+<li>
+<strong>Playlists</strong> made or changed in <strong>Engine DJ</strong> (with Two-way): new
+playlists and folders are created in Rekordbox with Engine DJ's tracks
+in its order; tracks added or moved in Engine DJ are added or moved in
+Rekordbox (tracks you removed in Engine DJ stay in Rekordbox); a
+playlist renamed in Engine DJ is renamed in Rekordbox. Tracks that
+aren't in Rekordbox's collection are left out. A playlist changed in
+both apps keeps Rekordbox's version; one deleted in Engine DJ isn't
+deleted in Rekordbox.</li>
+<li>Changed in <strong>both</strong>: the newest change wins (each app records when it
+last edited a track). When an app doesn't say, or if you chose <strong>Ask
+me</strong> in Settings → Sync, the track is listed under <strong>Changed in both
+libraries</strong>: pick <strong>Copy Rekordbox's</strong> or <strong>Leave Engine DJ's</strong>, and the
+preview updates. Undecided ones aren't written and come up again next
+time.</li>
+<li>Cues or loops <strong>removed</strong> in one app stay in the other.</li>
+<li>
+<strong>Moved copies:</strong> a track at a different path in the other library (for
+example on a stick) is recognised as the same song when exactly one song
+fits (same size, length, artist and title). <strong>Probably the same track,
+moved</strong> lists the ones where several fit; they're not linked. To repair
+files that moved on this computer, use Tidy → Files → Moved files.</li>
+</ul>
+<p>The first sync between two libraries works as before; remembering starts
+from there.</p>
+<p><strong>Undoing a sync.</strong> <strong>Recent syncs</strong> (on the Sync screen before you
+preview) lists the last syncs and which libraries each one wrote.
+<strong>Undo this sync</strong> on the most recent one (also shown right after a sync)
+puts every library it wrote, Engine DJ and with two-way Rekordbox too,
+back exactly as it was before, and OpenCrate's memory with it. The apps must
+be closed. Changes made in them since that sync are undone too; their
+current state is backed up first, so you can go back from Backups.</p>
+<p><strong>Album art (Engine DJ):</strong> tracks get the cover embedded in their audio
+file, stored the way Engine DJ stores it, so it shows in Engine DJ and on
+Denon players. Tracks already in Engine DJ without a cover get it with the
+next sync; covers Engine DJ already has stay.</p>
+<h3 id="syncing-into-traktor">Syncing into Traktor</h3>
+<blockquote>
+<p><strong>New.</strong> Synced playlists have been checked in Traktor Pro 4; cues and
+beatgrids haven't been checked there as thoroughly. Try it on a copy of your
+collection first.</p>
+</blockquote>
+<p><strong>To:</strong> <strong>Traktor</strong> writes into Traktor's <code>collection.nml</code> (found in
+Documents → Native Instruments → Traktor, newest version; <strong>Change…</strong> picks
+another file, for example a copy). <strong>From</strong> can be OpenCrate, Rekordbox, a
+Rekordbox XML export or Engine DJ. (A Traktor collection can also be the
+<strong>From</strong> side, into Engine DJ, with its cues, loops and grids.) <strong>Quit Traktor first:</strong> it saves its
+collection when it closes and would undo the sync, so OpenCrate won't write
+while it's open.</p>
+<ul>
+<li>
+<strong>What</strong> and <strong>Mode</strong> work as above. <strong>Merge</strong> adds the songs, playlists
+and folders Traktor lacks. <strong>Rewrite</strong> also removes playlists, folders and
+playlist entries the source doesn't have (with the full library; with
+ticked playlists, only those are made to match). Traktor's smart lists,
+loops, recordings and Preparation lists stay.</li>
+<li>Songs stay in the collection unless you tick <strong>Also remove songs the source
+doesn't have</strong> (Rewrite of the full library only). Those songs leave
+Traktor's collection, with their cues and grids there; your music files are
+never deleted, and songs in the loops, recordings and Preparation lists
+stay. The preview lists them and OpenCrate asks once more before removing
+them. This includes songs only Traktor had, such as its demo tracks.</li>
+<li>
+<strong>Songs added</strong> to the collection come with their tags, rating, key, cues,
+loops and beatgrid. Traktor analyses them (waveform) itself. Your audio
+files aren't touched.</li>
+<li>
+<strong>Songs Traktor already has</strong> get only what they lack: empty tags and
+rating, cues and loops on free pads, and a beatgrid if there's none. Two
+options replace instead: <strong>Overwrite cues &amp; beatgrids</strong> and <strong>Overwrite
+track info &amp; ratings</strong> (an empty value never replaces one Traktor has).</li>
+<li>Traktor's fade-in, fade-out and load markers are never changed, nor the
+beatgrid of a song locked in Traktor.</li>
+<li>Traktor has eight pads for cues and loops together. A hot cue whose pad is
+taken moves to a free one; if none is free it's left out and listed under
+<strong>Skipped</strong>.</li>
+<li>Not copied: cue colours, beatgrids whose tempo changes, artwork and
+OpenCrate's tags.</li>
+<li>MP3s with a Lavc or Lavf header are written 26 ms later, which is where
+Traktor hears them.</li>
+</ul>
+<p>A verified backup of <code>collection.nml</code> is made before writing; <strong>Undo this
+sync</strong> and <a href="#backups-undoing-changes">Backups</a> put it back.</p>
+<h3 id="exporting-to-a-usb-stick">Exporting to a USB stick</h3>
+<p><strong>Sync → USB stick → Export to stick</strong> copies playlists from OpenCrate's
+own library (the default; pick <strong>Rekordbox</strong> above the list to use
+Rekordbox's library on this computer instead) to a stick, with the music, cues, loops and
+beatgrids, for <strong>Rekordbox</strong> (Pioneer players: both of Rekordbox's stick
+formats, for older players such as the CDJ-2000NXS2 and XDJ-XZ and newer
+ones such as the CDJ-3000X, XDJ-AZ and OPUS-QUAD) and/or <strong>Engine DJ</strong>
+(Denon players).</p>
+<ol>
+<li>
+<p>Tick the playlists on the left (a ticked folder takes all its
+playlists), or <strong>All playlists</strong> above the list. The bar at the bottom shows how many and roughly how much
+music that is, in orange if it won't fit on the stick.</p>
+</li>
+<li>
+<p>Choose the stick in <strong>Drives</strong> on the right (each shows its free space;
+<strong>↻</strong> looks for drives again).</p>
+</li>
+<li>
+<p>Tick <strong>Rekordbox</strong>, <strong>Engine DJ</strong> or both. A stick without an Engine
+DJ library gets a new, empty one when you export (so a completely fresh
+stick works, also on a computer without Engine DJ). If you'd rather let
+Engine DJ set the library up, plug the stick in with Engine DJ open once
+first. With Engine DJ ticked, <strong>Player preferences (Engine DJ)</strong> below
+chooses what the stick's player settings (its <code>user.profile</code>) do:
+<strong>Keep the stick's own</strong> (the default: an export never changes them) or
+<strong>Use "" from this computer</strong>, which puts that profile's settings on
+the stick (the stick's own file is backed up first, and Engine DJ must be
+closed).</p>
+</li>
+<li>
+<p><strong>Preview</strong> shows how many playlists and tracks go on the stick, and
+tracks left out (for example files missing on the computer). A track
+Rekordbox hasn't analysed, or whose beatgrid you've changed since,
+still goes on the stick: OpenCrate makes its waveform and grid from the
+audio and the grid. Nothing is written yet: the button then changes to <strong>Export to <em>stick</em></strong>.</p>
+</li>
+<li>
+<p><strong>Export to <em>stick</em></strong> (Engine DJ must be closed for an Engine export).
+The bar at the bottom shows how far it is in percent, the track just
+written (copied, or already on the stick) and the playlists it's in,
+the transfer speed, how much has been written and the time left.</p>
+</li>
+<li>
+<p>Click <strong>⏏</strong> next to the stick and unplug it once OpenCrate says it's
+ejected.</p>
+<p>When exporting from OpenCrate, the Preview also warns about songs in the
+playlists that haven't been analysed yet (they'd go on the stick without a
+beatgrid) and offers <strong>Analyse now</strong>. By default <strong>Export</strong> analyses them
+first and waits; Settings → Sync → <em>Wait for analysis before exporting to a
+stick</em> turns that off.</p>
+</li>
+</ol>
+<p>The stick always gets your library as it is on this computer, marked
+as your Rekordbox library's: Rekordbox recognises the tracks as its own,
+and each track and playlist keeps its number from the last export, so the
+players' history stays right. For Engine DJ, songs it already has on the
+stick (from its own export, or its import of the Rekordbox export) are
+reused, not added twice; the preview counts only new ones. Each music
+file is copied once and used by both formats; a file already on the stick
+is only copied again if it changed on your computer since (for example
+after Tidy fixed its tags). If a track's artist or album changed, it gets
+a new folder on the stick and the old copy stays there. For Rekordbox,
+playlists already on the stick that your library also has are exported
+again, so they stay (also when the stick keeps them in other folders);
+ones your library doesn't have leave the stick's Rekordbox list (the
+preview names them; their music stays on the stick). A playlist the stick
+keeps can also hold songs that aren't in your library any more (removed
+from it, or only ever on the stick): the preview says which playlists and
+how many, and the export waits until you tick <strong>Remove them from the
+stick's playlists</strong> (to keep them, import those playlists from the stick
+first, then export again). For Engine DJ,
+playlists and tracks are added, and nothing on the stick is removed. Each
+database is backed up before it's written, and your players' settings on
+the stick are left alone. Exporting is never done automatically. For now
+it works from Rekordbox's own library (not Engine DJ or an XML export). Exporting <strong>All playlists</strong> checks every playlist and track on the stick
+again and takes a while; to update a few playlists, tick just those.</p>
+<h3 id="importing-libraries-on-this-computer-into-opencrate">Importing libraries on this computer into OpenCrate</h3>
+<p><strong>Sync → Libraries</strong>: choose <strong>OpenCrate</strong> under <em>To</em>. <em>From</em> then lists the
+libraries found on this computer (Rekordbox, Engine DJ); tick one or both. With
+one library you can import the full library or just some playlists; with
+several, the whole of each comes in. <strong>Preview changes</strong>, then the same button, now <strong>Import into
+OpenCrate</strong>. This is a one-time import by hand, and it only adds: songs
+OpenCrate doesn't have yet, and playlists (playlists OpenCrate already has get
+only the songs they lack). Nothing in OpenCrate is removed and the other
+libraries are only read.</p>
+<p><strong>Audio files are never copied or moved</strong> by this import: the songs point at
+the files where they already are. (Only music from USB sticks is copied, into
+the import folder, because it would vanish with the stick.)</p>
+<p>OpenCrate <strong>always keeps every library's cues, loops, grids and info for each
+song</strong>, so you can switch between Rekordbox's and Engine DJ's later (see
+<em>Choosing a song's cues and grid</em>). The import screen asks three things:</p>
+<ul>
+<li>
+<strong>Which cues, loops and beatgrids does a song play with?</strong> <em>The ones I prefer
+in Settings</em> (the default) uses your Settings → General → Cues, grids and track
+info; <em>Don't pick any</em> leaves songs with OpenCrate's own until you choose. Songs
+that already have a pick keep it, unless you tick <em>Also change songs that
+already have a pick</em>. Songs you edited in OpenCrate's player keep their edits.</li>
+<li>
+<strong>Fill in blank tempo, key and ratings</strong> (on): only empty ones, never
+overwritten. The first library you tick fills first.</li>
+<li>
+<strong>Also import Rekordbox's built-in sampler sounds</strong> (on; Rekordbox only):
+Rekordbox keeps its own sampler sounds in its collection (its <em>Sampler</em>
+folder); untick to skip them.</li>
+</ul>
+<p>Songs that use another library's grid aren't analysed by OpenCrate.</p>
+<h3 id="importing-from-a-usb-stick">Importing from a USB stick</h3>
+<p><strong>Sync → USB stick → Import from stick</strong> brings a stick's playlists (for
+example ones made on another computer or on the players) into Rekordbox's
+or Engine DJ's library on this computer.</p>
+<ol>
+<li>Choose the stick in <strong>Drives</strong>. All of its libraries (Rekordbox
+OneLibrary, Rekordbox Device Library, Engine DJ) are ticked at the top
+of the playlist list; untick one to leave it out. They are read
+together: the same song in two libraries counts once, and a playlist
+that only some libraries have is marked with their names.</li>
+<li>Under the list, <strong>Songs on the stick</strong> says how many songs there are,
+how many OpenCrate has already, how many are new but already on this
+computer (they stay where they are) and how many have to be copied (and
+how much space that takes). Songs are recognised by their audio (the
+same file size and length, else the same artist, title and length), not
+by file names, which players shorten. If the stick holds some songs more
+than once (repeated exports can leave copies), a warning lists them;
+each is imported once and the copies are left on the stick.</li>
+<li>Tick the playlists to import (or <strong>All playlists</strong>), and choose the library to <strong>Import
+into</strong>.</li>
+<li>
+<strong>Preview</strong> lists each playlist: <strong>new</strong> (with how many tracks), <strong>+N
+tracks</strong> for one your library has already, or <strong>up to date</strong>, and
+tracks your library doesn't have.</li>
+<li>
+<strong>Import into <em>library</em></strong> (that app must be closed).</li>
+</ol>
+<p>Playlists from the stick's libraries are matched to the songs already in
+your library, by the same rules. <strong>Into OpenCrate's own
+library</strong>, tracks only the stick has are <strong>copied from the stick into your
+import folder</strong> (Settings → General → Music from USB sticks) and added, so
+you get the playlists <em>and</em> the audio; a song a library on this computer
+already has is used where it is and not copied. Into Rekordbox's or Engine DJ's library nothing is copied from
+the stick, and tracks that library doesn't have are left out. A playlist your
+library has already (also in another folder, e.g. "Imported Playlists")
+gets only the tracks it lacks; new ones are created in the folder of the
+same name, or at the same place as on the stick. Nothing is removed. The
+library is backed up first, and if it's your primary library, your other
+libraries get the playlists too. Importing is never done automatically.</p>
+<p><strong>Cues, loops, beatgrids and track info.</strong> Rekordbox, Engine DJ and every
+stick library can each hold their own cues, loops and beatgrid for the same
+song. When you import into OpenCrate, it <strong>keeps every one of them</strong> next to
+the song, remembered with where it came from (for example "TEILE STICK ·
+OneLibrary" or "Engine DJ (this computer)"); nothing is replaced or thrown
+away. Which one OpenCrate uses comes from your choices in <strong>Settings →
+General → Cues, grids and track info</strong>: Rekordbox's, Engine DJ's or none for
+cues and loops; Rekordbox's, Engine DJ's or OpenCrate's own analysis for the
+beatgrid; and whether the stick's version or the one on this computer wins
+when a song has both. The choice is made only for songs that don't have one
+yet, so it never overrides one you made. After changing those settings, press <strong>Update cues and grids only</strong> (next to Preview, when importing into OpenCrate) to apply them to songs OpenCrate already has; it applies your settings to every matching song <strong>in the playlists you ticked</strong> (all songs if none are ticked), replacing earlier choices, including songs you had OpenCrate analyse. It imports no playlists and copies no files. A song that uses Rekordbox's or Engine DJ's grid isn't analysed automatically. If you choose <strong>Analyze</strong> on such a song yourself, OpenCrate analyses it and uses its own grid (the other grid is still kept). An import won't take that back, but <strong>Update cues and grids only</strong> does. Only data that belongs to the very
+same song is kept; Engine DJ's positions are shifted to match Rekordbox's
+timeline, and an MP3 that can't be measured is left out and reported.</p>
+<h3 id="choosing-a-songs-cues-and-grid">Choosing a song's cues and grid</h3>
+<p>For a song in OpenCrate's own library, right-click → <strong>Cues &amp; grid versions…</strong>
+shows every version OpenCrate holds: OpenCrate's own, Rekordbox's, Engine
+DJ's, and each stick's (with a summary such as "3 hot cues · 1 loop" or "128.00
+BPM · first beat at 0.240 s"). Pick one for the cues and loops and one for the
+beatgrid; it applies at once and you can switch back any time. Nothing is
+deleted. If you edited the song's cues or grid in OpenCrate's player, those
+edits come before any library's version; choosing a library's version asks
+first and forgets those edits. The track info (tempo, key, rating) of each
+library is listed to look at.</p>
+<p><strong>Several songs at once.</strong> Select tracks (for example everything in a
+playlist: click the list, then ⌘A / Ctrl+A) and right-click → <strong>Cues &amp; grid
+versions…</strong>. Choose, separately for cues and loops and for the beatgrid, to use
+Rekordbox's, Engine DJ's or OpenCrate's own, and whose copy wins when a song has
+both a stick's and this computer's. Each choice shows how many of the songs have
+that version; songs without it stay as they are. Songs you edited in the player
+are left alone unless you tick the box that lets their edits be forgotten.</p>
+<p><strong>Which one is in use</strong> shows in the <strong>Cues/Grid</strong> column of the track list
+(right-click the column headers to show or hide it): <strong>RB</strong> for Rekordbox's,
+<strong>EDJ</strong> for Engine DJ's, <strong>OC</strong> for OpenCrate's own. One tag means the cues and
+the grid come from the same place, two ("RB/OC") mean cues/grid. Hover a cell
+for the full name, such as the stick it comes from.</p>
+<h3 id="merging-duplicate-songs">Merging duplicate songs</h3>
+<p>Right-click → <strong>Merge duplicate songs…</strong> lists songs OpenCrate's own library
+holds more than once (for example the same song added from two sticks).
+Songs that are the very same file are ticked; ones with the same artist and
+title but clearly different files are not, so you can look first. For each,
+the radio button marks the copy to keep (by default one whose file is there,
+then the one in most playlists). Merging puts the kept song in every playlist
+the copies were in, keeps every version of their cues and grids, and removes
+the other tracks from OpenCrate's library. <strong>Audio files are never deleted or
+moved.</strong> Settings → General → Cues, grids and track info says whose cues and
+grid a merged song uses.</p>
+<h3 id="saving-cue-and-grid-edits">Saving cue and grid edits</h3>
+<p>Hot cues, memory cues, saved loops and beatgrids you change in OpenCrate's
+player are saved into your DJ library on their own, a moment after your
+last change, like ratings: into the library the track is from (and your
+other libraries too if it's the <strong>primary library</strong>, Settings → Sync),
+backed up first. If that app is open, the edits wait and are saved when
+you close it (or when OpenCrate next starts); the status bar says so. While
+an edit isn't in your DJ library yet, the deck shows <strong>EDITED</strong>: click it
+to go back to the library's own cues, loops or grid instead. To undo a
+saved edit, restore the library from <strong>Backups</strong>.</p>
+<p>Tracks a library doesn't have, and tracks Engine DJ hasn't analysed yet,
+can't take the edits there: they stay <strong>EDITED</strong> in OpenCrate (load the track
+in Engine DJ once, or sync it, and they follow).</p>
+<p><strong>Engine DJ:</strong> OpenCrate's hot cues replace Engine's for those tracks, and the
+beatgrid replaces Engine's. Memory cues stay in OpenCrate (Engine DJ has
+none). Loops saved in OpenCrate replace Engine's, on its 8 loop pads (a loop
+keeps its pad, the others fill free pads in time order); if you didn't
+change a track's loops, Engine's stay.</p>
+<p><strong>Rekordbox:</strong> OpenCrate's hot cues and memory cues replace Rekordbox's for
+those tracks. Loops saved in OpenCrate replace Rekordbox's: a hot loop keeps
+its pad unless a hot cue now sits there, other loops become memory loops.
+If you didn't change a track's loops, Rekordbox's stay, except a hot loop
+on a pad that now holds a OpenCrate hot cue. The beatgrid replaces
+Rekordbox's, in the track's analysis files, the same way Rekordbox saves
+a grid you move yourself; those files are backed up with the library and
+restored with it. A track Rekordbox hasn't analysed yet can't take a grid
+(it stays EDITED). Rekordbox has a fixed set of cue colours: OpenCrate's hot
+cue colours are all among them, and any other colour gets the nearest
+Rekordbox colour. If
+your library uses Cloud Library Sync, OpenCrate says so: Rekordbox then sends
+the saved cues to your other computers when it next syncs.</p>
+<h2 id="tidy-cleaning-up-your-library">Tidy: cleaning up your library</h2>
+<p>Tidy finds and fixes problems in track info and files: broken characters,
+spam in comments, "ALL CAPS" titles, files that crash imports on players,
+and so on. You always see every change before anything is written.</p>
+<p><strong>Library</strong> chooses which tracks to check: <strong>OpenCrate library</strong> (the
+default: every song in OpenCrate's library once, wherever it came from) or
+<strong>DJ app library…</strong> (one Rekordbox or Engine DJ library on this computer).
+With OpenCrate's library, fixes are written into the audio files, into the
+other libraries ticked below, and into OpenCrate's own library, and Undo
+(in Backups) puts all of them back. <strong>Changes go to</strong> shows where fixes are
+written:</p>
+<ul>
+<li>
+<strong>Audio files</strong> – always. Each file is backed up before it's changed.</li>
+<li>
+<strong>Rekordbox</strong> – if ticked, the fixes go straight into Rekordbox's library
+too (backed up first; Rekordbox must be closed). If unticked, Rekordbox
+only sees the changes after you select the tracks there and choose
+<strong>Reload Tag</strong>.</li>
+<li>
+<strong>Engine DJ</strong> – if ticked, Engine DJ's library is kept in step (backed
+up first; Engine DJ must be closed).</li>
+</ul>
+<p><strong>When everything is kept in step</strong> (Settings → Sync → <em>Keep everything in
+step</em> is on, and Rekordbox and Engine DJ are both ticked under <strong>Changes go
+to</strong> in Settings → Tidy &amp; backups), Tidy hides the library choice and the
+tick boxes: it always works on OpenCrate's whole library and a single line
+says that changes go everywhere. If you untick one of them, or switch the
+mirroring off, the choices come back.</p>
+<p>If you change a track in Rekordbox or Engine DJ after Tidy showed its
+preview, OpenCrate notices when you apply: those changes are left out (and
+listed), so Tidy never overwrites an edit you made in the meantime. Scan
+again to see the current values.</p>
+<p>Tidy's tools are listed on the left, in three groups, each with a short line
+saying what it does (drag the list's edge to make it wider or narrower):</p>
+<ul>
+<li>
+<strong>Tags</strong>: <a href="#smart-fixes">Smart fixes</a>, Genres &amp; artists
+(<a href="#genres-and-artists">Genres and Artists</a>; switch between the two with the
+buttons above the list) and <strong>Find tags online</strong> (<a href="#tag-lookup">Tag lookup</a>).</li>
+<li>
+<strong>Files</strong>: <a href="#health">Health</a>, <a href="#duplicate-files">Duplicates</a>,
+<a href="#moved-files">Moved files</a> and <a href="#artwork">Artwork</a>.</li>
+<li>
+<strong>USB stick</strong>: <strong>Check USB stick</strong> (<a href="#usb-stick">USB stick</a>).</li>
+</ul>
+<p>Tidy works on libraries on this computer. It doesn't change Rekordbox XML
+exports (they can be out of date) or USB sticks (those are exported
+copies: fix the library on your computer, then export again). USB sticks
+have their own check, see <a href="#usb-stick">USB stick</a>.</p>
+<h3 id="smart-fixes">Smart fixes</h3>
+<p>A checklist of fixes that run together:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Fix</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Repair broken characters</td>
+<td>
+<code>CafÃ©</code> → <code>Café</code>, and removes invisible characters such as hidden direction marks</td>
+</tr>
+<tr>
+<td>Decode web characters</td>
+<td>
+<code>&amp;amp;</code> → <code>&amp;</code>, <code>&amp;#39;</code> → <code>'</code>
+</td>
+</tr>
+<tr>
+<td>Remove promotional text</td>
+<td>"Free Download", "OUT NOW", "[Promo]" and similar</td>
+</tr>
+<tr>
+<td>Remove web addresses</td>
+<td>URLs, domains and e-mail addresses. For comments you choose: <strong>clear the whole comment</strong> (such comments are nearly always ads) or <strong>remove only the address</strong>
+</td>
+</tr>
+<tr>
+<td>Replace characters with spaces</td>
+<td>e.g. <code>Artist_Name_Track</code> → <code>Artist Name Track</code>; pick which characters</td>
+</tr>
+<tr>
+<td>Remove track numbers from titles</td>
+<td>
+<code>01 - Title</code> → <code>Title</code>; real titles like "5 Minutes Late" are left alone</td>
+</tr>
+<tr>
+<td>Split artist out of the title</td>
+<td>for tracks with no artist: <code>Artist - Title</code> becomes artist + title; for tracks with one, a title starting with that same artist loses it (<code>Cristina Lazic - Jumpin'</code> → <code>Jumpin'</code>)</td>
+</tr>
+<tr>
+<td>Remove the label from titles</td>
+<td>
+<code>Jumpin' (Original Mix) - Bamboleo</code> → <code>Jumpin' (Original Mix)</code>, when the end matches the track's label or the label in its album (<code>Cabeza EP - Bamboleo Records</code>)</td>
+</tr>
+<tr>
+<td>Put mix names in parentheses</td>
+<td>
+<code>Track - Original Mix</code> → <code>Track (Original Mix)</code>
+</td>
+</tr>
+<tr>
+<td>Fill in the remixer</td>
+<td>from titles like <code>Track (Someone Remix)</code>
+</td>
+</tr>
+<tr>
+<td>Fix ALL CAPS / all lowercase</td>
+<td>Title Case for titles, artists and albums written entirely in capitals or lowercase</td>
+</tr>
+<tr>
+<td>Tidy spacing</td>
+<td>double spaces, spaces at the ends, stray separators</td>
+</tr>
+<tr>
+<td>Repair broken dates</td>
+<td>dates in a file's tags that apps can't read, such as a year written <code>25-08-2017</code>: Rekordbox shows the year as 25, and OpenCrate can't read the file's artwork or change its tags. The file and your libraries get the year it contains (2017); the preview shows what the file says. Only MP3, WAV and AIFF files have this kind of date</td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li>Tick the fixes you want and click <strong>Scan with … fixes</strong>.</li>
+<li>The list on the right shows every change (before → after). Click a fix
+on the left to show only its changes; use the search box to find tracks.
+Untick any change you don't want.</li>
+<li>Ticking or unticking a fix updates the list by itself; changes you
+unticked stay unticked.</li>
+<li>Click <strong>Apply selected</strong>. While it writes you can click <strong>Stop</strong> (files
+already changed stay changed) or <strong>Stop and undo</strong> (everything changed
+so far is restored).</li>
+</ol>
+<p>If Rekordbox isn't being written to, a yellow banner lists tracks whose
+files are fixed but Rekordbox doesn't show it yet, and in which playlists
+to find them. Click <strong>Write into Rekordbox now</strong>, or save a playlist to
+import into Rekordbox (File › Import › Import Playlist), select all its
+tracks and choose <strong>Reload Tag</strong>.</p>
+<h3 id="genres-and-artists">Genres and Artists</h3>
+<p>All genres (or artists) with how many tracks use each. Select one or more,
+type a new name and click <strong>Preview</strong> to rename or merge them (e.g.
+"Deep house", "Deep-House" → "Deep House"). Leave the name empty to remove
+it from those tracks.</p>
+<h3 id="artwork">Artwork</h3>
+<p>Finds and fixes cover art. By default it works on <strong>OpenCrate's own library</strong> (every song once,
+whichever app it came from); you can instead choose a Rekordbox or Engine DJ
+library on this computer (not Rekordbox XML, not USB sticks),
+and you see everything before anything is written.</p>
+<p>The Artwork tab has three parts, chosen with the strip along the top:
+<strong>Missing covers</strong>, <strong>Shrink covers</strong> and <strong>Undo</strong>. Each has its own list and
+its own main button (highlighted); a number on the part shows how many items
+it has. Switching between them doesn't lose your results.</p>
+<p><strong>Missing covers.</strong> Click <strong>Find covers</strong>: OpenCrate lists tracks whose audio file has no cover
+picture and, in the same step, searches for one online by artist and title.
+(<strong>Just list them</strong> only lists the tracks; <strong>Look up online</strong> then searches.) For searching, the
+text is cleaned the same way Smart fixes cleans it: promo text, web
+addresses, track numbers, mix names and "feat." parts are ignored. Each
+candidate image is shown with a badge:</p>
+<ul>
+<li>
+<strong>Exact</strong> (ticked for you): artist and title agree with the track,
+ignoring capitals, accents and "&amp;".</li>
+<li>
+<strong>Maybe</strong> (not ticked): a different mix (including a plain title against a
+named mix), extra artists, or the track has no artist to compare. Look at
+the picture and tick it if it's right.</li>
+</ul>
+<p>The list is one scrollable list, in review order: <strong>Maybe</strong> first (the ones
+that need your eye), then <strong>Exact</strong>, then tracks where nothing was found.
+You can also sort alphabetically or by date added, ascending or descending.
+Results appear as the search goes, so you can start reviewing before it
+finishes, and <strong>Stop</strong> keeps what was found so far.</p>
+<p>Only the cover is ever changed: titles, artists and other tags are never
+touched. Tick <strong>Also tick uncertain (Maybe) matches</strong> to have those ticked
+for you too (you can still untick any row); Maybe rows stay at the top of the
+list. Click a row to see its cover large in the panel beside the list, with
+the other options under it. <strong>Search for…</strong> lets you look up a different
+artist and title for one track, for example the original of a bootleg, and
+use that cover while your own title stays as it is.</p>
+<p>When the track has an album tag, results from that album are listed first,
+because the same song can be on a single, an album and a compilation, each
+with its own cover.</p>
+<p>Covers are shrunk to at most 800 pixels as a baseline JPEG (the kind every
+player can read) and embedded as the front cover. Other pictures in the file
+are kept; for M4A files all covers are replaced. Each file is backed up
+first (tags and artwork, or the whole file, as set in
+<a href="#settings">Settings</a>), and every change can be undone: the file goes back
+byte for byte.</p>
+<p>Engine DJ's library is updated too when <strong>Keep Engine DJ's library in step</strong>
+is on (Engine DJ must be closed). Rekordbox's own artwork is not written:
+select the changed tracks in Rekordbox and choose <strong>Reload Tag</strong> (one action
+for a whole selection) to show the new cover. <strong>Save playlist for
+Rekordbox</strong> (after applying) writes the changed tracks as a playlist you can
+import there and select all. This worked in a test for a track whose cover
+Rekordbox didn't have; whether Reload Tag also replaces a cover Rekordbox
+already shows isn't confirmed yet.</p>
+<p>To skip the checking, turn on <strong>Add artwork found online without asking</strong>
+in Settings. Then only Exact matches are added by themselves; Maybe ones
+still wait for you. Those are backed up and can be undone too.</p>
+<p><strong>Shrink covers.</strong> Lists the covers that Health flags (too big, PNG or
+unknown format, CMYK, progressive JPEG) and shows each one's size before and
+after, with the reason. Only the ones worth changing are ticked: covers that
+are too big and get smaller, covers in a format players can't show (CMYK,
+unknown), and progressive JPEGs or PNGs that shrink by at least a fifth.
+The rest stay listed but unticked, because turning a JPEG into a new JPEG
+loses a little quality and often doesn't make the file smaller; tick them
+yourself if you know a player of yours needs it. Next to the <strong>Shrink</strong>
+button OpenCrate shows how much space the ticked covers free up and how many
+of them will now show on every player (CMYK, PNG and progressive covers become
+plain JPEGs). Backups, undo and Engine DJ work as above.</p>
+<p><strong>Where it looks.</strong> For each track OpenCrate tries, in this order, stopping
+as soon as one gives an Exact match: (1) your own computer: a <code>cover.jpg</code>
+(or <code>folder.jpg</code>, <code>front.jpg</code>...) in the track's folder, another track of the
+same album that already has a cover, and the cover Rekordbox or Engine DJ
+already keep for the track (Engine's is a small 256 px copy, marked "low
+resolution"); then (2) iTunes, (3) Deezer, (4) Discogs, if you added your
+own token, and (5) MusicBrainz with the Cover Art Archive. To keep lookups
+quick, only this computer, iTunes and Deezer are on to start with; Discogs
+and MusicBrainz are slower (one request a second each) and you switch them
+on yourself. Four tracks are looked up at the same time. After a lookup the
+screen shows what each source matched, so you can see which are worth
+having on. Each cover in the list says where it came from. Settings → Tidy &amp;
+backups → Missing artwork lets you choose the sources, and add a <strong>Discogs
+token</strong> (create a free
+one at discogs.com → Settings → Developers → Generate new token; <strong>Test
+token</strong> checks it). Discogs is the best source for vinyl and underground
+releases. The token is only sent to Discogs.</p>
+<p>Searching the online services sends only the artist and title text (and the
+album, if the track has one); no files are uploaded. OpenCrate keeps to
+MusicBrainz's limit of one request per second, so a long list takes a
+while, and you need an internet connection.</p>
+<h3 id="health">Health</h3>
+<p><strong>Check all files</strong> reads every audio file (nothing is changed) and reports
+problems, grouped by how serious they are:</p>
+<ul>
+<li>
+<strong>Problems:</strong> missing or empty files.</li>
+<li>
+<strong>Warnings:</strong> files changed since they were imported, accented names
+stored differently on disk than in the library (fine on a Mac, but
+Linux-based players such as Denon's won't find them on a USB stick),
+hidden macOS <code>._</code> files, risky characters in file names, formats most
+players can't play, old ID3v2.2 tags, unusual or oversized artwork,
+tracks listed twice, tags OpenCrate couldn't read.</li>
+<li>
+<strong>Good to know:</strong> very long paths, high sample rates (above 48 kHz /
+24-bit), missing artwork, progressive JPEG artwork, duplicate tracks.</li>
+</ul>
+<p>Click a group to see its tracks. The check uses all your computer's cores, so
+a big library is read quickly.</p>
+<p>Health also finds FLAC, WAV and AIFF files that were made from an MP3 or
+another lossy file.
+Saving an MP3 as FLAC makes the file bigger but doesn't bring the sound back:
+the top of the spectrum stays empty. OpenCrate decodes every lossless file and
+looks for the frequency where the sound stops, and reports it with what that
+usually means (for example "about 128 kbps MP3"):</p>
+<ul>
+<li>
+<strong>Fake lossless</strong> (a warning): the sound ends below 19.5 kHz, the typical
+range of MP3 and AAC files up to about 256 kbps.</li>
+<li>
+<strong>Possibly fake lossless</strong> (good to know): it ends between 19.5 and 20.7 kHz.
+A 320 kbps MP3 ends there, but so does a master that was low-passed on
+purpose.</li>
+</ul>
+<p>It's a hint, not proof. Files below 44.1 kHz, very quiet or very short files
+can't be judged and are left out, and ALAC files (<code>.m4a</code>) aren't checked yet.
+The first check is slower than the others because it decodes every lossless
+file. OpenCrate remembers each file's result while the file is unchanged, so
+later checks only listen to new or changed files.</p>
+<h3 id="duplicate-files">Duplicate files</h3>
+<p><strong>Tidy → Files → Duplicates → Find duplicates</strong> looks for audio files that are
+exact copies of each other (the same bytes, for example <code>Song.aiff</code> and
+<code>Song-1.aiff</code>) across Rekordbox, Engine DJ and OpenCrate's own library on
+this computer. Finding only reads files. Click a song to see its copies,
+which libraries list each one, how many playlists and cues they carry, and
+which copy stays: a name without a copy suffix (<code>-1</code>, <code>(1)</code>, <code>copy</code>) first,
+then the one with more playlists, cues and rating, then the one added first.
+Click another copy to keep that one instead, or untick a song to leave it
+alone. Only identical files are listed, never the same song in another format
+or mix (use <strong>Merge duplicate songs</strong> for those). The first search reads every
+file that shares its size with another; later searches reuse what was read
+while a file is unchanged. The ✕ in the status bar stops it.</p>
+<p><strong>Remove copies</strong> (button at the top and bottom, usable once you've found
+duplicates): the extra copy's playlist places, cues, rating, tags and
+versions move to the copy that stays, and the extra entry leaves OpenCrate's
+library. If Engine DJ's library is kept in step (the <strong>Changes go to</strong> switch
+on this screen, the same one as the other Tidy tools; on by default) the same
+happens there: playlist places move to the copy
+that stays, and its rating, hot cues, loops and beat grid fill gaps (what the
+kept copy already has is never overwritten). Engine DJ must be closed, and
+its library is backed up first. If no library lists the extra file any more,
+it goes to the <strong>Trash</strong> (Finder's / Explorer's <em>Put Back</em> brings it back); a
+file Rekordbox still lists stays where it is.</p>
+<p>If Rekordbox's library is kept in step too (the <strong>Rekordbox</strong> switch in the
+same row; Rekordbox must be closed, and its library is backed up first), every
+Rekordbox playlist that held the extra copy gets the copy that stays in its
+place (once, if it held both), and the rating is carried over if the kept copy
+has none. The extra <strong>track itself stays in Rekordbox's collection</strong> for now,
+so its file stays on disk too: select those tracks in Rekordbox and use
+<em>Remove from Collection</em>; the next time you run Find duplicates they are the
+only copies left. A pair is only changed in Rekordbox when the copy that stays
+is in Rekordbox as well.</p>
+<p><strong>Undo last removal</strong> puts OpenCrate's, Engine DJ's and Rekordbox's libraries
+back to how they were. It refuses if either changed since (so nothing you did
+afterwards is lost) and says why. OpenCrate doesn't move files out of the
+Trash itself: it lists them so you can use Put Back. A record of each removal
+and a copy of OpenCrate's library from before it are kept in OpenCrate's data
+folder (<code>duplicate-sets</code>).</p>
+<h3 id="moved-files">Moved files</h3>
+<p>If you moved or renamed music files outside OpenCrate, the songs show as
+missing and won't play. <strong>Tidy → Files → Moved files</strong> finds them again and points
+OpenCrate, Rekordbox and Engine DJ at the new files. Cues, loops, beatgrids,
+ratings and playlists stay with the song.</p>
+<ol>
+<li>
+<strong>Search in:</strong> OpenCrate suggests the folders where most of your music
+lives. Remove any you don't want, and <strong>Add folder…</strong> for the place the
+files moved to (a different drive, a renamed folder).</li>
+<li>Click <strong>Find moved files</strong>. OpenCrate looks at every audio file in those
+folders and compares it with each missing song by file size and length.
+Nothing is changed.</li>
+<li>Every found song is labelled:
+<ul>
+<li>
+<strong>sure</strong>: the size is exactly the same and the length agrees. These are
+ticked for you.</li>
+<li>
+<strong>maybe</strong>: the file name and length agree but the size differs (the file
+was re-tagged), or only the size agrees. Not ticked; check them.</li>
+<li>
+<strong>choose</strong>: several files fit. Pick the right one from the list.
+Files that already belong to another song in your library are never offered.</li>
+</ul>
+</li>
+<li>Click <strong>Point … songs at their files</strong>. Rekordbox and Engine DJ must be
+closed. Each library is backed up first, as with every change OpenCrate
+makes. <strong>Undo</strong> (next to the result) puts every library back on the old
+locations; it also appears under Convert's history.</li>
+</ol>
+<p>Your audio files are never moved, renamed or deleted. Songs that aren't found
+stay as they were; add the right folder and search again. Only the libraries
+on this computer are searched: songs on a USB stick or in a Rekordbox XML file
+aren't checked.</p>
+<h3 id="tag-lookup">Tag lookup</h3>
+<p>Fills in <strong>album, year, label and genre</strong> from online services (iTunes, and
+Discogs and MusicBrainz if you switched them on in Settings → Tidy &amp; backups
+→ Missing artwork; labels come only from Discogs). Choose which of the four
+fields to fill, then click <strong>Find tags</strong>: OpenCrate lists the tracks missing
+at least one of them (unless you untick that) and looks them up online in the
+same step (<strong>Just list them</strong> only lists; <strong>Look up online</strong> then searches).
+Results appear as they come
+in, in one list: tracks where only a likely match was found (<strong>Maybe</strong>) are
+at the top for you to check, sure matches (<strong>Exact</strong>) are ticked, and tracks
+with no match are at the end. Every change is shown field by field (for
+example "Genre: — → Dance"), and you can untick single fields.</p>
+<p>Rules that keep your library safe: <strong>titles and artists are never touched</strong>
+(they are what OpenCrate searches by) and <strong>nothing is ever cleared</strong>. By
+default only empty fields are filled; <strong>Replace differing values too</strong>
+also overwrites existing ones. For the year, OpenCrate uses the original
+release year, not a compilation's or a reissue's. Applying works like the
+other Tidy parts: the audio files, Engine DJ and Rekordbox are updated (each
+backed up first), and Undo in Backups puts everything back. If a song is on
+several albums you see the one OpenCrate picked before you apply, and can
+untick it.</p>
+<h3 id="usb-stick">USB stick</h3>
+<p>Checks a DJ USB stick with a Rekordbox export and/or an Engine DJ library.
+Nothing on the stick is changed, except junk you choose to delete.</p>
+<ol>
+<li>Pick the stick and click <strong>Check stick</strong>.</li>
+<li>OpenCrate shows:
+<ul>
+<li>the stick's <strong>file system</strong> (FAT32 and exFAT are safest; OpenCrate warns
+about Mac-only or Windows-only formats),</li>
+<li>what's on it (tracks in the Rekordbox export and Engine library),</li>
+<li>which <strong>Rekordbox databases</strong> it has. Rekordbox writes two: one for
+newer players (CDJ-3000X, XDJ-AZ, OPUS-QUAD, OMNIS-DUO) and one for
+older players (CDJ-2000NXS2, XDJ-XZ, CDJ-3000 before firmware 3.30).
+If both are there but list different playlists or tracks, OpenCrate says
+which, because newer and older players would then show different
+things. Exporting again from Rekordbox 7.2.11 or newer fixes it,</li>
+<li>
+<strong>junk files</strong>: macOS <code>._</code> files and <code>.DS_Store</code> files, and a leftover
+Rekordbox export lock,</li>
+<li>
+<strong>track problems</strong>, with each track's position in the export
+(<code>#670 · …</code>). Players import tracks in this order, and some stop at a
+track they can't handle, so the position helps find it.</li>
+</ul>
+</li>
+<li>
+<strong>Delete selected junk</strong> removes only the junk files you tick. Your
+tracks, playlists and exports are never touched.</li>
+</ol>
+<h2 id="remote-library-players-browse-opencrate-over-the-network">Remote library: players browse OpenCrate over the network</h2>
+<p><strong>Settings → Remote library</strong> lets Denon / Engine OS players (SC6000,
+Prime) on the same Wi-Fi or network browse and play the songs in OpenCrate's
+own library, the way Engine DJ's "Engine Remote Library" does, without a USB
+stick. Turn it on, then on the player open the computer's library; OpenCrate
+asks "Allow this player?" each time a player connects. Only
+songs in OpenCrate's own library are shared, and only with players you allow.</p>
+<ul>
+<li>It works only while <strong>Engine DJ is closed</strong> (both would use the same
+network ports); OpenCrate starts sharing by itself when Engine DJ closes.</li>
+<li>The player shows playlists, the whole collection, search, artwork, and
+plays the music from your computer; the cues, loops and grid it shows are
+the ones OpenCrate uses for the song.</li>
+<li>The player lists OpenCrate by a short name such as "MacBook of Dennis"
+(your computer's type and name), so it fits in the player's source list.</li>
+<li>A change you make in OpenCrate while a player is connected (a new title,
+a song added to a playlist, a cue you move) shows on the player within a
+second or two, and a cue you set or remove on the player shows at once in
+a deck that has the song loaded. Hot cues you set in OpenCrate's deck are named "Cue 1", "Cue 2"... and saved loops "Loop 3" (by pad number) on the first pad no hot cue uses, since Rekordbox shares its 8 pads between hot cues and loops; saved loops reach the player and loops you save on the player come back.</li>
+<li>
+<strong>Cues and loops you set on the player are saved in OpenCrate</strong> as your
+own cues for that song (Versions keeps the cues it had before, so nothing
+is lost). Only hot cues and loops are exchanged; memory cues stay in
+OpenCrate. The player always sorts its list by title.</li>
+<li>
+<strong>Beatgrid edits</strong> on the player are saved in OpenCrate the same way as
+cues (the grid it had before stays in Versions), and a grid you edit in
+OpenCrate's deck reaches the player.</li>
+<li>
+<strong>Star ratings</strong> go one way: a rating you set in OpenCrate shows on the
+player, but the player doesn't report ratings you change on it (checked
+on an SC6000: nothing is sent), so change ratings in OpenCrate.</li>
+<li>Other programs on the network can see the shared library only after you
+allow their player; nothing is shared while the setting is off.</li>
+</ul>
+<h2 id="convert-changing-audio-formats">Convert: changing audio formats</h2>
+<p>Converts tracks to FLAC, WAV, AIFF, Apple Lossless (ALAC), AAC or MP3. The
+converter (FFmpeg) is part of OpenCrate; there is nothing to install.</p>
+<p><strong>Choose your default format</strong> in Settings → Convert (AIFF to begin with).</p>
+<p><strong>Convert new songs automatically.</strong> Tick <strong>Convert new songs automatically
+when they are added to OpenCrate</strong> in Settings → Convert (off to begin with).
+After that, songs you drag into OpenCrate (or into a playlist) or add with
+<strong>Add music</strong> are converted to your default format first, the library points at
+the converted file, and only then are they analysed. Songs that can't be
+converted without losing quality, or that already have a converted copy beside
+them, are added as they are. The status bar shows the progress and a
+<strong>Cancel</strong> button.</p>
+<p><strong>Convert some tracks.</strong> Select them in the Library and choose <strong>Convert to
+AIFF</strong> (or your default format) from the track menu. It starts at once; the
+status bar shows the progress and a <strong>Cancel</strong> button. Afterwards a message
+tells you how many were converted and how many were skipped and why.</p>
+<p><strong>Convert a whole library or playlists.</strong> Open the <strong>Convert</strong> tab, choose
+where to look (the whole library, one library, or ticked playlists), and click
+<strong>Scan</strong>. OpenCrate checks every file and shows what it found: how many
+files can be converted (by current format, with their total size), how many
+are already in the target format, which were skipped and why, and any missing
+files. Click <strong>Convert N files</strong> to run them; <strong>Cancel</strong> stops after the
+song being converted (files already done stay done).</p>
+<p>For every conversion the original file is never changed or deleted. The new
+file goes next to it, with the new extension (a number is added if the name is
+taken). Tags and embedded artwork are copied (WAV and AIFF files can't carry
+artwork).</p>
+<p><strong>OpenCrate never makes a file "better" than it is.</strong> Files that would only
+get bigger are skipped, and the scan doesn't offer them:</p>
+<ul>
+<li>a lossy file (MP3, AAC) can't become FLAC, WAV, AIFF or ALAC,</li>
+<li>a lossy file can't be written at a higher bit rate than it has (a 192
+kbit/s MP3 to AAC stays at 192), and converting an MP3 to MP3 at the same
+rate is refused,</li>
+<li>lossless files (FLAC, WAV, AIFF, ALAC) can become anything. They keep
+their bit depth (24-bit stays 24-bit).</li>
+</ul>
+<p><strong>Switch tracks to the new files.</strong> By default (Settings → Convert, or the
+box in the Convert tab) the track in OpenCrate, Rekordbox and Engine DJ is
+pointed at the converted file instead of the original. Cues, loops,
+beatgrids, ratings and playlists stay with the track; Engine DJ's cue and
+beatgrid positions are adjusted for the difference in MP3 timing between the
+apps. Rekordbox and Engine DJ must be closed (OpenCrate tells you before it
+converts anything if one is open), and each library is backed up first.
+<strong>Undo switch</strong>, and the <strong>Earlier switches</strong> list in the Convert tab, put the
+libraries back on the original files. The original files stay on your disk
+either way; delete them yourself when you are happy.</p>
+<p>Cue positions on a converted MP3 haven't been checked against real players
+yet. After converting to MP3 or AAC, play a few cues to make sure they still
+land where they should, and undo the switch if they don't.</p>
+<h2 id="player-preferences-settings-on-a-usb-stick">Player Preferences: settings on a USB stick</h2>
+<p>The <strong>Player Preferences</strong> tab (in <strong>Sync</strong>, next to <strong>Libraries</strong> and <strong>USB stick</strong>) edits what a DJ player takes from a USB stick, the
+same settings Rekordbox calls <strong>My Settings</strong> (Preferences → DJ System).
+At the top, each plugged-in stick is a button, next to <strong>This computer</strong>
+(Rekordbox's own copy, and Engine DJ's profiles); click one to see its
+settings, then choose <strong>Rekordbox</strong> or <strong>Engine DJ</strong> below. The settings are on
+three pages, as Rekordbox groups them: <strong>Player</strong> (quantize, auto cue,
+sync, time mode, tempo range, jog, display and brightness, language and
+more), <strong>Mixer</strong> (fader curves, headphones, talk-over, MIDI) and
+<strong>General</strong> (overview waveform, key display).</p>
+<ul>
+<li>Click a choice to change a setting; changed ones are marked. <strong>Save</strong>
+writes them. The old settings files are copied to OpenCrate's backups
+first (in <code>player-settings</code>), and only the settings you changed are
+touched.</li>
+<li>
+<strong>Keep Rekordbox's own settings the same</strong> (on by default): when you
+save a stick's settings, Rekordbox's own My Settings on this computer get
+the same values, so Rekordbox doesn't ask "Do you want to update My
+Settings on the device?" when you plug the stick in. This needs Rekordbox
+closed; if it's open, the stick is saved and OpenCrate says Rekordbox's
+own weren't changed. A change you make in Rekordbox itself shows up here:
+a stick whose settings differ from Rekordbox's offers <strong>Use Rekordbox's
+settings</strong>.</li>
+<li>
+<strong>Reset</strong> gives the stick (or Rekordbox) Rekordbox's own default
+settings. <strong>Copy from</strong> another plugged-in stick takes over its
+settings. If a stick has no settings files yet, <strong>Create</strong> makes them.</li>
+<li>A settings file OpenCrate doesn't recognise (damaged, or from a newer
+Rekordbox) is never overwritten: OpenCrate says so instead.</li>
+</ul>
+<p>For a USB stick there are four more pages, Rekordbox's <strong>Category</strong>,
+<strong>Sort</strong>, <strong>Column</strong> and <strong>Color</strong> preferences:</p>
+<ul>
+<li>
+<strong>Category</strong> and <strong>Sort:</strong> an <em>active</em> list (in the order a player shows
+it) and an <em>inactive</em> list. Select an entry, then use the arrows to make
+it active or inactive and <strong>Up</strong> / <strong>Down</strong> to move it. Rekordbox keeps
+some entries (Track, Playlist, History, Search, Folder; Default and
+Alphabet in Sort) always on.</li>
+<li>
+<strong>Column:</strong> the item a player shows next to the track name (newer players
+only).</li>
+<li>
+<strong>Color:</strong> the names of the eight track colours.</li>
+</ul>
+<p><strong>Save</strong> here changes both of the stick's Rekordbox databases (the older
+one that CDJ-2000 style players read and the newer one) in step, after a
+backup. Rekordbox must be closed. Don't change these in Rekordbox itself
+on a stick OpenCrate exported: Rekordbox 6.8.7 damaged such a stick when a
+category was added.</p>
+<h3 id="engine-dj-profile">Engine DJ profile</h3>
+<p>Choose a stick, then <strong>Engine DJ</strong>, to edit the profile on an Engine DJ
+stick (Denon, Numark and other Engine players): sync mode, quantize, speed
+range, track end warning, waveform style, player colours and the rest of
+what Engine DJ's own preferences hold. A stick keeps <strong>one</strong> profile, with
+no name; Engine DJ's named profiles live on this computer.</p>
+<ul>
+<li>Choosing a stick opens <strong>the profile that is on the stick</strong> (first in
+the <strong>Profile</strong> menu, under the stick's name; it says "same as …" when
+its settings equal one of Engine DJ's profiles). The menu's other
+entries are Engine DJ's profiles from this computer: <strong>picking one puts
+it on the stick straight away</strong> (the stick's old profile is backed up
+first).</li>
+<li>Click a choice to change a setting, then <strong>Save</strong>: that changes the
+stick's own profile only. The old file is backed up first (in
+<code>player-settings</code>). Engine DJ must be closed.</li>
+<li>
+<strong>Save as profile</strong> stores the stick's settings as a new named profile
+for Engine DJ on this computer. An existing profile is never overwritten.</li>
+<li>The stick's own profile is listed first, under the stick's name, as in
+Engine DJ.</li>
+<li>Under <strong>This computer</strong> you can edit Engine DJ's own profiles, and each
+plugged-in stick's profile, the same way (with a backup). Handy for trying a change: edit one, pick it in
+Engine DJ and see what it does, before touching a stick.</li>
+<li>
+<strong>Nudge Sensitivity</strong> and <strong>Track End Warning</strong> are sliders. The page
+has OpenCrate's own look; <strong>Settings → Appearance → Engine DJ profile
+settings</strong> can switch it to a copy of Engine DJ's preferences window
+(flat cells, the chosen one green and underlined).</li>
+<li>
+<strong>Deck colors:</strong> pick the <strong>Device</strong> (Players, 2 Deck Consoles or 4 Deck
+Consoles), then click a coloured cell in the grid (a player's Layer A or
+B, or a console deck) to open Engine DJ's colour wheel and click one of
+its eight colours. Changed cells get an outline until you save.</li>
+<li>The settings are grouped and named as in Engine DJ's own profile window
+(Playback, Cues/Loops, Display, Safety, Library, Deck colors).  A profile file OpenCrate doesn't
+recognise is never overwritten.</li>
+</ul>
+<h2 id="backups-undoing-changes">Backups: undoing changes</h2>
+<h3 id="libraries">Libraries</h3>
+<p>Every backup OpenCrate made of your DJ libraries: which app, when, why, and
+how many tracks changed since. Select one to see exactly which tracks were
+added, removed or changed since then. <strong>Restore</strong> puts the library back
+exactly as it was; the current state is backed up first, so a restore can
+be undone too. The DJ app must be closed. OpenCrate keeps the 20 most recent
+backups per library. Each backup shows its size (an Engine DJ library backup
+is typically 50 MB), and the tab shows how much space all backups use. To free
+space, tick backups and choose <strong>Delete selected…</strong>, or use <strong>Keep newest…</strong>
+to delete everything older than the newest few of a library. OpenCrate asks
+first and tells you how much space it frees. A deleted backup can't be
+restored or brought back.</p>
+<h3 id="tag-changes">Tag changes</h3>
+<p>Every time Tidy changed audio files: what changed in which file, and
+whether Rekordbox and Engine DJ were updated. <strong>Undo these changes</strong>
+restores the files exactly as they were (byte for byte) and puts the old
+values back in Rekordbox and Engine DJ. Artwork changes (Tidy → Files → Artwork) are
+listed here too; undo those in Tidy → Files → Artwork. Each record shows how much disk
+space its backups use. <strong>Delete selected…</strong> (or <strong>Delete undone records…</strong>)
+removes records and their backups to free space, after asking; those changes
+can then no longer be undone.</p>
+<h2 id="cloud-backup">Cloud backup</h2>
+<p><strong>Settings → Cloud</strong> keeps copies of your libraries and your music somewhere
+other than your computer's drive, so a lost or broken computer doesn't take
+them with it. Once you've chosen where, OpenCrate can back up by itself, or you
+press <strong>Back up now</strong>. USB sticks aren't included. You can also set this up in
+the first-start setup.</p>
+<p><strong>Where.</strong> Choose <strong>A folder</strong>: one that Dropbox, Google Drive, OneDrive or
+iCloud Drive keeps in step (that service then uploads it), or a folder on a
+network drive (NAS). OpenCrate makes an <code>OpenCrate</code> folder inside it. Or
+choose <a href="#without-the-services-app"><strong>A cloud service or server (no app needed)</strong></a>,
+where OpenCrate sends the files itself.</p>
+<h3 id="without-the-services-app">Without the service's app</h3>
+<p>This needs an extra module, which OpenCrate offers to download (about 30 MB,
+Apple Silicon Macs for now). Pick a
+<strong>Service</strong>:</p>
+<ul>
+<li>
+<strong>Dropbox, OneDrive, Google Drive, pCloud, Box:</strong> press <strong>Connect …</strong> and
+sign in in your browser. You have five minutes; <strong>✕</strong> in the status bar
+stops it. OneDrive uses your own default drive. With Google Drive,
+OpenCrate only gets to see the files it put there itself, not the rest of
+your Drive. Google Drive can show <strong>isn't set up in this copy of
+OpenCrate</strong>: then use a folder that Google Drive's app keeps in step.</li>
+<li>
+<strong>WebDAV server</strong> (many NAS boxes, Nextcloud): the address, user name and
+password. The address must start with <code>https://</code>. For a server without
+encryption you can tick <strong>Allow http</strong>, but then anyone on the same network
+can read your password and files.</li>
+<li>
+<strong>SFTP server:</strong> the server's name, port (usually 22), your user name, and
+a password or a private key file (with its passphrase, if it has one).
+<strong>Folder on the server</strong> is optional; without it your home folder there is
+used. The first time, OpenCrate saves the server's key and shows its
+fingerprint. If the server ever presents another key, OpenCrate refuses to
+talk to it. If you know why it changed (the server was reinstalled),
+<strong>Disconnect</strong> and connect again.</li>
+<li>
+<strong>S3 storage</strong> (Amazon S3, Backblaze B2, Wasabi, MinIO and others): the
+endpoint (empty for Amazon), the region, an existing bucket, and the access
+key and secret key.</li>
+</ul>
+<p><strong>Connect</strong> tries the account first (for a server, by writing a small file and
+removing it again), and only an account that works is saved. Sign-ins and
+passwords are kept in a file called <code>rclone.conf</code> in OpenCrate's data folder,
+readable only by your user account on the computer. Server passwords there are
+scrambled, not truly encrypted, so treat that file as secret. It is never part
+of a cloud backup. <strong>Disconnect</strong> forgets the sign-in; the backups stay where
+they are. Deleted backups may stay in the service's own bin for a while and
+count towards your storage there.</p>
+<p><strong>Moving to another place</strong> (say from Dropbox to OneDrive). Choose the new
+place as above. OpenCrate then offers <strong>Move them here</strong>, which copies your
+earlier backups across and checks that every file arrived. The old place is only
+read. The files pass through your computer, so a large music backup can take
+hours; if it's interrupted, press the button again and it carries on. Once
+everything is there you can <strong>Delete old copies…</strong>, or leave them. Nothing is
+deleted unless you ask. If several computers back up to the same place, their
+backups all move, but each computer has to be pointed at the new place itself.</p>
+<p><strong>What to back up.</strong> Tick what you want; each shows its approximate size.
+Everything is ticked to begin with.</p>
+<ul>
+<li>
+<strong>OpenCrate library:</strong> your playlists, cues, grids, tags and settings in
+OpenCrate. Sign-in tokens (such as your Discogs token) are left out.</li>
+<li>
+<strong>Rekordbox library:</strong> its database, <code>master.db</code>. It may include your
+Rekordbox account details, so keep the backup folder private.</li>
+<li>
+<strong>Engine DJ library:</strong> the databases of your Engine Library on this
+computer.</li>
+<li>
+<strong>Traktor collection:</strong> <code>collection.nml</code>: songs, playlists, cues, loops and
+beatgrids.</li>
+<li>
+<strong>Rekordbox analysis files:</strong> waveforms, beatgrids and artwork (Rekordbox's
+<code>share</code> folder). Rekordbox keeps its beatgrids only here, so without these
+a restore can't bring your grids back. The first upload is large (often
+hundreds of MB); later ones send only what changed.</li>
+<li>
+<strong>Music files:</strong> the audio files your libraries on this computer list,
+each once, with their number and total size. Songs that are only on a USB
+stick aren't taken. Files that are only online (iCloud, OneDrive or Dropbox
+"online only") are skipped, because reading them would download them. The
+first upload can take hours; later ones send only new and changed files.</li>
+</ul>
+<p><strong>Room.</strong> Under the list OpenCrate shows how much space is free there, when it
+can tell. For a folder that a cloud service syncs, that is the room on your
+drive: your cloud plan needs room too, which OpenCrate can't see. If your music
+is bigger than the free space, you get a warning. The libraries are always
+backed up first, so music that doesn't fit never costs you the library backup;
+OpenCrate says what was left out. You can stop a backup with <strong>✕</strong> in the
+status bar; what is already uploaded stays, and the next backup carries on.</p>
+<p><strong>Back up automatically</strong> (on by default) works as soon as you have chosen a
+place. It backs up your ticked libraries when OpenCrate starts and a few
+minutes after something changed. <strong>Music files</strong> join only after you have
+pressed <strong>Back up now</strong> once with them ticked, so choosing a folder never starts
+a many-gigabyte upload by itself. A backup shows in the status bar, with <strong>✕</strong>
+to stop it, and you can quit while an automatic one runs: it carries on another
+time. If there is no internet or you stopped it, it waits until the next start
+or until you press <strong>Back up now</strong>; an unplugged drive is waited for. A DJ
+library whose app is open is backed up after you close the app.</p>
+<p><strong>Interrupted uploads carry on.</strong> If a backup is cut off (you quit, stop it,
+lose the connection or the computer sleeps), nothing already uploaded is sent
+again; only the file that was halfway starts over. With automatic backups on,
+it continues at the next start, music included; otherwise press <strong>Back up now</strong>.
+To stop an unfinished music upload for good, untick <strong>Music files</strong>.</p>
+<p><strong>The cloud next to a library.</strong> In the sidebar, each library that is backed up
+shows a small cloud. Hover over it to see when it was backed up.</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Icon</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cloud with a checkmark</td>
+<td>Backed up, and nothing changed since (including your music, if ticked)</td>
+</tr>
+<tr>
+<td>Cloud with dots</td>
+<td>Something changed or is missing; the tooltip says what happens next</td>
+</tr>
+<tr>
+<td>Cloud with an arrow</td>
+<td>Backing up now</td>
+</tr>
+<tr>
+<td>Orange cloud with <strong>!</strong>
+</td>
+<td>Copied into iCloud Drive, but iCloud hasn't uploaded it yet</td>
+</tr>
+</tbody>
+</table></div>
+<p>What the checkmark means depends on where the backups go. With iCloud Drive on
+a Mac, OpenCrate asks macOS and shows the checkmark only once the files are
+really uploaded; if the orange cloud stays, check that your iCloud storage
+isn't full. With Dropbox, Google Drive, OneDrive or a network drive as a
+folder, it means the files are copied into that folder: the service's own app
+uploads them, so check it is running and has room. With a cloud service or
+server without its app it means they are uploaded. Libraries with no cloud aren't in the
+backup (not ticked, never backed up, a Rekordbox XML file or a USB stick).</p>
+<p><strong>Close Rekordbox, Engine DJ and Traktor first.</strong> One that is open is left out, and
+OpenCrate says so. Backing up a DJ library also makes the usual copy under
+<strong>Backups → Libraries</strong>.</p>
+<p>Each computer keeps its 5 newest cloud backups, the newest one of each of the
+last 14 days that had one, and the 5 newest you made yourself. The list shows
+the backups
+of every computer that uses the same folder, with <strong>Restore…</strong> for each part
+and <strong>Delete</strong> for the whole backup.</p>
+<p><strong>Restoring</strong></p>
+<ul>
+<li>
+<strong>OpenCrate library:</strong> it is downloaded and checked, and replaces your
+library when you next start OpenCrate (<strong>Restart OpenCrate now</strong>, or
+<strong>Don't restore</strong> to change your mind). The library it replaces is kept in
+OpenCrate's data folder (a file starting <code>krate.db.before-restore-</code>).
+Anything you changed after the backup isn't in the restored one, including
+changes that were still waiting to be written to Rekordbox or Engine DJ.
+A backup from a newer OpenCrate is refused: update first.</li>
+<li>
+<strong>Rekordbox, Engine DJ or Traktor library:</strong> close the DJ app. After you
+confirm, the library is downloaded, checked and put back. What it held until
+then is backed up first, so <strong>Backups → Libraries</strong> can take you back. This
+works only if the library is in the same place as when it was backed up;
+otherwise OpenCrate says so. The downloaded copy stays under <strong>Backups →
+Libraries</strong>, marked with a small cloud.</li>
+<li>
+<strong>Music files:</strong> songs that are missing on this computer are copied back to
+where they were. Files that are already there are never replaced or
+deleted. If a drive isn't connected, the rest is restored and OpenCrate says
+how many are left.</li>
+<li>
+<strong>Rekordbox analysis files:</strong> close Rekordbox. Files that differ are copied
+into the <code>cloud-restores</code> folder in OpenCrate's data folder and then
+replaced, missing ones are added, and none are deleted. To get a whole
+Rekordbox library back, restore both the library and its analysis files.</li>
+</ul>
+<p>Songs are remembered by where their files are, so on another computer the
+libraries only find music that is in the same place.</p>
+<h2 id="settings">Settings</h2>
+<p>Settings are grouped in a sidebar:</p>
+<ul>
+<li>
+<strong>General → Updates:</strong>
+<ul>
+<li>
+<strong>Install updates automatically:</strong> downloads new versions in the
+background and installs them when you quit OpenCrate.</li>
+<li>
+<strong>Tell me about updates</strong> (default): shows a banner; you decide when.</li>
+<li><strong>Don't check for updates.</strong></li>
+<li>
+<strong>Check now</strong> looks right away. If you skipped a version, <strong>Offer it
+again</strong> brings it back.</li>
+</ul>
+</li>
+<li>
+<strong>General → OpenCrate's data:</strong> the folder where OpenCrate keeps its own
+data: its library (OpenCrate's own playlists, the list of your DJ
+libraries), the backups it makes before changing your DJ libraries, and
+downloaded modules. Your music and your DJ apps' libraries aren't part
+of it. <strong>Change folder…</strong> copies everything into an empty folder you
+choose (for example on a bigger or external drive), checks the copy,
+and uses it after you restart OpenCrate; the old folder is left as it
+is, so you can delete it yourself once you're happy. <strong>Use the standard
+folder</strong> goes back (after a restart) to the standard folder, which holds
+your data as it was when you moved it away; anything done since then
+stays in your folder. Don't use a folder that Dropbox, Google Drive,
+OneDrive or iCloud Drive syncs: a library that is in use can be damaged
+there (OpenCrate warns you). Use <a href="#cloud-backup">Cloud backup</a> instead. If
+your folder can't be found when OpenCrate
+starts (an unplugged drive), OpenCrate says so and doesn't open
+anything else in its place: connect the drive and restart.</li>
+<li>
+<strong>General → DJ libraries:</strong> the libraries you chose not to be asked
+about at startup. <strong>Ask again</strong> offers one again the next time OpenCrate
+starts.</li>
+<li>
+<strong>Analysis:</strong> <strong>Analyse tracks automatically</strong> (on by default) decides
+whether tracks you add to OpenCrate are analysed by themselves. Turn
+it off to analyse only what you pick with right-click → <strong>Analyze</strong>.
+<strong>Wait for the power adapter</strong> pauses automatic analysis while the
+computer runs on battery and carries on once it's plugged in. Analyze
+always works, and the ✕ in the status bar stops a running analysis.
+<strong>Songs analysed at once</strong> runs several analyses side by side. The
+starting value and the limit depend on your computer: OpenCrate looks at how
+many fast cores and how much memory it has (on a Mac with 4 fast cores and
+16 GB, it starts at 2 and allows up to 6; a bigger chip gets more, a small
+laptop fewer). Each one uses about 0.8 GB of memory. In a test on that Mac, 2
+at once was about 1.5× faster and 4 about 2×; beyond the number of fast cores
+it stopped helping (8 was slower than 1). If there isn't enough free memory
+when analysis starts, OpenCrate uses fewer. Lower it if you play out of
+Rekordbox or Engine DJ while OpenCrate analyses.
+<strong>BPM range</strong> (Auto, 58 - 115, 68 - 135, 78 - 155, 88 - 175 or 98 - 195)
+makes the analyser halve or double a tempo that falls outside it, so a
+tempo isn't found at half or double speed; it applies to tracks analysed
+from then on (right-click → <strong>Analyze</strong> redoes one). <strong>Key notation</strong>
+shows keys as stored, with Sharps (C#m), Flats (Dbm), Open Key (12m) or
+Camelot (12A) in the track list and on the decks; the stored key never
+changes. <strong>Find missing keys</strong> works out the key of songs in OpenCrate's
+own library that have none (it only fills empty keys; the ✕ in the status
+bar stops it).</li>
+<li>
+<strong>Appearance → Theme:</strong> Match OS theme (light or dark as your computer is
+set, changing with it), Dark, Light, Gray, High contrast or Classic
+Winamp.</li>
+<li>
+<strong>Appearance → Accent colour:</strong> pick any colour (click the square for a
+colour wheel, or one of the dots) for the highlight of the chosen tab,
+buttons and selections, on top of the theme. "Use the theme's colour"
+goes back. The menus inside Sync, Tidy and Backups are highlighted the
+same faint way as the main tabs.</li>
+<li>
+<strong>Appearance → App icon:</strong> the picture shows the icon OpenCrate has now;
+click it to open a window with all the choices (a vinyl record and DJ
+headphones on white glow (the standard), dark, white, pastel, bright and gradient backgrounds) and
+click one to use it. It changes the icon in the Dock (Mac) or on the
+taskbar (Windows) while OpenCrate is open, and is applied again each
+time you start it. The icon of the app file in Finder or Explorer, and
+the one shown when OpenCrate is closed, stay the standard one.</li>
+<li>
+<strong>Appearance → Track list size:</strong> a slider from smaller (more tracks on
+screen) to larger, with a preview; the list follows as you drag.
+<strong>Reset</strong> goes back to the standard size.</li>
+<li>
+<strong>Appearance → Track list waveforms:</strong> the small overview waveform of
+each track. <strong>Where:</strong> faint behind the title (the default) or in its
+own <strong>Waveform</strong> column (move, resize or hide it like the other
+columns). <strong>Colours:</strong> <strong>Blue</strong>, <strong>Tri-band</strong> (bass, mids and highs
+layered in blue, orange and white) or <strong>RGB</strong> (red = bass, green =
+mids, blue = highs), the same looks as the deck waveforms. Tri-band
+and RGB need the track's frequency analysis, which Rekordbox, Engine
+DJ and OpenCrate's own analysis provide; a track without it is drawn
+blue. <strong>Shape:</strong> <strong>Full</strong> (mirrored around the middle) or <strong>Half</strong>
+(one side, rising from the bottom). The sample rows show your choice
+at once. After updating, OpenCrate reads your Rekordbox and Engine DJ
+libraries once more to pick up the frequency data.</li>
+<li>
+<strong>Appearance → Album art:</strong> show or hide covers in the track list and on
+the decks. OpenCrate keeps small copies of the covers (in your computer's
+cache folder), so they appear right away instead of being read from the
+audio files each time; a changed cover is picked up automatically. The
+section shows how many are cached and how much space they use. <strong>Clear
+all</strong> empties the cache; <strong>Choose playlists…</strong> clears only the covers of
+the playlists you tick (ticking a folder includes everything inside).
+Each playlist and folder shows how much space its covers take, and the
+button shows what clearing the ticked ones frees (tracks in several
+playlists count once).
+Cleared covers are read from the files again as they come into view.</li>
+<li>
+<strong>Player &amp; mixer:</strong>
+<ul>
+<li>
+<strong>Waveform frame rate:</strong> the waveforms move as smoothly as your screen
+allows (up to 120 Hz on ProMotion MacBooks). <strong>Always</strong> caps it at 120
+or 60 fps; <strong>On battery</strong> sets a separate cap while unplugged (60 fps
+unless you change it). Lower caps use less power. <strong>Show the frame
+rate</strong> shows the screen's rate and the waveform frames drawn per second
+(whichever deck is playing) next to the 1 deck / 2 decks buttons.</li>
+<li>
+<strong>Deck waveforms:</strong> <strong>Blue</strong> (one colour), <strong>Tri-band</strong> (bass, mids
+and highs layered in blue, orange and white) or <strong>RGB</strong> (red = bass,
+green = mids, blue = highs).</li>
+<li>
+<strong>When OpenCrate starts:</strong> <strong>Start maximized</strong>, <strong>Start minimized</strong> or
+<strong>Remember the last state</strong> (open or minimized, as you left it). Also
+<strong>Minimize on other screens</strong> (on unless you turn it off): collapses the
+player while Sync, Tidy, Backups or Settings is open and opens it again
+in the library.</li>
+<li>
+<strong>EQ controls:</strong> <strong>Knobs</strong> or <strong>Kill buttons</strong>.</li>
+<li>
+<strong>Mixer EQ:</strong> the mixer whose EQ the decks copy, so a mix you prepare
+sounds close to how it will in the booth: Pioneer DJM-900NXS2, DJM-A9,
+DJM-V10 (4 bands), AlphaTheta Euphonia (its 3-band isolator),
+Allen &amp; Heath Xone:92 and Xone:96 (4 bands). Each one lists where its
+figures come from. Pioneer doesn't publish the exact curves of the
+DJM-900NXS2 and DJM-A9, so those two are approximations. Switching puts
+the EQ knobs back in the centre.</li>
+<li>
+<strong>Playback:</strong> <strong>A loaded track starts at</strong> its cue point (as before) or
+the start of the track (0:00). <strong>Sync matches</strong> Bar (downbeats line up,
+falling back to the beat for half or double time), Beat (as before) or
+Tempo only (no phase jump). <strong>Sync button:</strong> a click switches sync on and
+off, or a click switches it on and Shift+click off. <strong>Quantize new cues and
+loops to</strong> Off, 1/4 beat, 1/2 beat, 1 beat (as before) or 1 bar; the deck's
+Q button still switches it on and off. <strong>Time display:</strong> <em>Static</em> shows
+the track's original time; <em>Dynamic</em> scales elapsed and remaining time by
+the tempo fader, so it shows the real time left. <strong>Waveform zoom:</strong> 2 to
+60 seconds of track on the deck waveform (the magnifier buttons still
+change one deck).</li>
+</ul>
+</li>
+<li>
+<strong>Audio → Sound format:</strong> <strong>Sample rate</strong> (the device's own, or 44.1, 48,
+88.2 or 96 kHz), <strong>Buffer size</strong> (the device's own, or 128 to 2048 frames:
+smaller means less delay but can crackle) and <strong>Output channels</strong> (1/2, 3/4
+and so on, for an audio interface or DJ controller; the other channels stay
+silent). Only what your device supports is offered. If it can't do a choice
+OpenCrate plays with the device's own setting and says so. Changing one
+reloads the decks: tracks pause and stay where they were.</li>
+<li>
+<strong>Library → Cues:</strong> <strong>Hot and memory cues</strong> (default), <strong>Hot cues only</strong> or
+<strong>Memory cues only</strong>: which cues the deck cue list shows and Sync to Engine
+DJ copies (Engine DJ has no memory cues, so they go into free hot cue
+slots). It never deletes or overwrites anything in a library. The Rekordbox
+writers don't use it yet.</li>
+<li>
+<strong>Audio → Output device:</strong> where the decks play: <strong>System default</strong>
+(your computer's sound setting) or a specific device such as headphones,
+an audio interface or a DJ controller. Switching pauses anything playing;
+loaded tracks stay where they were, with their tempo, EQ and sync. If the
+chosen device is unplugged, OpenCrate uses the system default until it's
+back. <strong>Refresh list</strong> looks for newly connected devices.</li>
+<li>
+<strong>Sync → Main library:</strong> <strong>Use OpenCrate as my main library</strong> copies your
+whole Rekordbox and Engine DJ libraries on this computer (the ones
+OpenCrate finds) into OpenCrate's own library: every song (where its file is;
+nothing is copied or moved), every playlist, and each library's cues, loops,
+grids and track info, kept as versions your Settings defaults choose from
+(Rekordbox's sampler files are left out). It also remembers which song in
+OpenCrate is which track in each library, and each library's own id.
+OpenCrate asks first and only reads your libraries; nothing in them changes.
+You can do it again later: songs already there aren't added twice. Keeping
+the libraries in step with each other from OpenCrate has started: see
+<strong>Passing changes on</strong> below.</li>
+<li>
+<strong>Sync → Passing changes on</strong> (on by default once you've used OpenCrate as
+your main library): playlist changes you make in OpenCrate's own library
+(a new playlist or folder, renaming, moving, songs added or removed,
+reordering) are written into Rekordbox and Engine DJ by themselves, with a
+backup of each first. If one of them is open, the change waits and is
+written when it closes (or when OpenCrate next starts); the message after
+the edit says which. A playlist OpenCrate has and the other app doesn't is
+created there. Star ratings, track info (title, artist, genre …), cues,
+loops and beatgrids you change in OpenCrate go the same way, and wait the
+same way when the app is open. <strong>Deleting a playlist or folder is not passed
+on</strong> unless you also tick <strong>Mirror deletions too</strong>: then it is deleted in
+Rekordbox and Engine DJ as well (never the songs, only playlists and
+folders). Songs that aren't in Rekordbox or Engine DJ yet are not added by
+this; use Sync → From OpenCrate for that. <strong>What you change in Rekordbox
+or Engine DJ comes back</strong> into OpenCrate when you close that app (and when
+OpenCrate starts): playlists (new ones, added songs, the order of songs, and
+with Mirror deletions on, deleted ones and removed songs), star ratings,
+track info, cues, loops and beatgrids, and songs you added there. The other
+app then gets them from OpenCrate. Only changes made since OpenCrate first
+looked are followed. If OpenCrate has a change of its own waiting for a
+song, that change goes first and wins. Track info coming back changes
+OpenCrate's copy and the other app, not the tags inside your audio files.
+<strong>Settings → Sync → Keep everything in step</strong> switches passing on, taking back
+and mirroring on or off together; each can also be set alone, so you can keep
+your libraries apart and sync by hand instead.</li>
+<li>
+<strong>Sync → Primary library:</strong> edits you make in OpenCrate (ratings,
+playlists, cues and grids) in the primary library also go straight into
+your other libraries (one whose app is open gets them when it closes or
+with the next sync). If you have both Rekordbox and Engine DJ, Rekordbox
+is the primary library until you choose another. Once you've used
+OpenCrate as your main library, OpenCrate is the primary library. <strong>None</strong>: edits go
+only into the library you're viewing, and the others catch up when you
+sync.
+<ul>
+<li>
+<strong>Sync automatically when Rekordbox closes</strong> (off by default; with
+Rekordbox as the primary library): when you quit Rekordbox and its
+library changed, OpenCrate syncs it into Engine DJ in the background, like
+the Sync button with Merge, one way (changes made in Engine DJ wait for
+a manual sync). It's backed up and listed under Recent syncs, so it
+can be undone. If Engine DJ is open, a track changed in both apps, more
+than 200 tracks would change, or the two were never synced by hand,
+OpenCrate tells you to open Sync instead.</li>
+</ul>
+</li>
+<li>
+<strong>Sync → When something changed in both libraries:</strong> for track info,
+rating, cues, loops and beatgrid: <strong>Newest change wins</strong> (default: the
+app that edited the track last; asks when that's unknown), <strong>Ask me</strong>,
+<strong>The library I sync from wins</strong>, <strong>The library I sync into wins</strong>, or
+for cues and loops <strong>Keep both</strong> (the other's go into free slots).</li>
+<li>
+<strong>Tidy &amp; backups:</strong>
+<ul>
+<li>
+<strong>Where Tidy writes its changes:</strong> write into Rekordbox's library, and
+keep Engine DJ's library in step (both on by default). The same switches
+are on the Tidy screen.</li>
+<li>
+<strong>Missing artwork:</strong> <strong>Add artwork found online without asking</strong> (off by
+default). Only Exact matches are added by themselves, and they are
+backed up and can be undone.</li>
+<li>
+<strong>Before changing audio files, back up…</strong> <strong>Tags and artwork only</strong>
+(recommended: small backups, and undo still restores the exact original
+file) or <strong>The entire file</strong> (a full copy of every file before it's
+changed).</li>
+</ul>
+</li>
+<li>
+<strong>Cloud:</strong> backups of your libraries in a synced folder; see
+<a href="#cloud-backup">Cloud backup</a>.</li>
+<li>
+<strong>Modules:</strong> optional parts OpenCrate downloads only when you want them, so
+the app itself stays small (audio analysis, file conversion and the
+like, as they become available). Each shows its size with <strong>Download</strong>,
+<strong>Update</strong> or <strong>Remove</strong>. Every module is signed by OpenCrate and checked
+before it's installed. A feature that needs a module offers the
+download the first time you use it. There are no modules yet.</li>
+<li>
+<strong>About:</strong> OpenCrate's version and licence. <strong>Copy log</strong> copies OpenCrate's log
+(what it did and any errors) for a bug report; <strong>Show log file</strong> opens
+its folder.</li>
+</ul>
+<h2 id="battery">Battery</h2>
+<p>On a laptop, the top right corner of the window shows the battery: its
+charge, with a green bolt beside it while charging, or a plug while on the
+power adapter but not charging. Next to it is the time: how long the
+battery lasts on battery, how long until full while charging, or <strong>Fully
+charged</strong>. <strong>Charging on hold</strong> means macOS is keeping the battery below
+full to protect it. It updates within a couple of seconds of plugging in or
+out. Computers without a battery don't show it.</p>
+<h2 id="the-status-bar">The status bar</h2>
+<p>The bar at the bottom shows what OpenCrate is doing (importing, scanning,
+writing tags, syncing…) and, for each DJ app:</p>
+<div class="table"><table>
+<thead>
+<tr>
+<th>Badge</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Rekordbox open · read-only</strong></td>
+<td>OpenCrate won't change Rekordbox's library until you quit Rekordbox</td>
+</tr>
+<tr>
+<td><strong>Rekordbox closed · writable</strong></td>
+<td>OpenCrate can write into Rekordbox (after a backup); keep it closed until OpenCrate is done</td>
+</tr>
+<tr>
+<td><strong>Rekordbox · files only</strong></td>
+<td>Writing into Rekordbox is off in Settings; use Reload Tag in Rekordbox</td>
+</tr>
+<tr>
+<td><strong>Engine DJ open / closed</strong></td>
+<td>The same for Engine DJ</td>
+</tr>
+</tbody>
+</table></div>
+<p>Hover over a badge for details.</p>
+<h2 id="not-in-opencrate-yet">Not in OpenCrate yet</h2>
+<p>Planned, but not available in this version:</p>
+<ul>
+<li>More mixing tools: crossfader, beat jump</li>
+<li>Filter and effects; keyboard shortcuts; DJ controller support; a
+headphone (cue) output</li>
+<li>Exporting to a USB stick from Engine DJ's library or an XML export</li>
+<li>Cleaning old copies of music off a stick</li>
+<li>Identifying songs by their sound (AcoustID); writing Rekordbox's own
+artwork</li>
+<li>Removing the extra duplicate tracks from Rekordbox's collection (Tidy → Files →
+Duplicates moves their playlist places and rating, but the tracks stay
+until you remove them in Rekordbox); tags in Rekordbox's My Tags</li>
+<li>Backups on a fixed schedule (cloud backups can be automatic when something
+changed; there is no timetable)</li>
+<li>Syncing OpenCrate's library between two computers</li>
+</ul>
+<p>The Windows version hasn't been tested much yet; reports are especially
+welcome.</p>
+<h2 id="reporting-problems">Reporting problems</h2>
+<p>Tell us what you did, what you expected and what happened, and include a
+screenshot if you can. Settings → About → <strong>Copy log</strong> copies OpenCrate's log;
+paste it into your report. It lists what OpenCrate did (imports, syncs, saves,
+backups) and any errors, with file paths but no passwords. If a library looks wrong after a change, close the
+DJ app and restore the backup from <strong>Backups → Libraries</strong> (or undo the
+change in <strong>Backups → Tag changes</strong>) before doing anything else.</p>
+<p>If OpenCrate shows <strong>Please update OpenCrate</strong> when it starts, your OpenCrate library
+was last opened by a newer version. Click <strong>Get the latest version</strong> and
+install it; nothing has been lost or changed. (Versions before 0.1.3 quit
+straight away in this case instead of showing the message.)</p>
+<p>OpenCrate is free software under the
+<a href="https://www.gnu.org/licenses/gpl-3.0.html" rel="nofollow">GNU General Public License v3.0</a>.</p>
+
+      </article>
+    </div>
+  </section>
+  <script>if (matchMedia("(max-width: 900px)").matches) document.querySelector(".doc-nav").open = false;</script>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="32" height="32">OpenCrate</a>
+        <p>A free DJ library manager for Mac and Windows. Rekordbox, Engine DJ and Traktor in one place.</p>
+      </div>
+      <div><h4>Product</h4><ul>
+        <li><a href="index.html#features">Features</a></li>
+        <li><a href="download.html">Download</a></li>
+        <li><a href="whats-new.html">What's new</a></li>
+        <li><a href="https://ko-fi.com/whatmeansgithub" target="_blank" rel="noopener">Donate on Ko-fi</a></li>
+      </ul></div>
+      <div><h4>Help</h4><ul>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="manual.html">User manual</a></li>
+        <li><a href="https://github.com/WhatMeansGithub/OpenCrate-releases/issues">Report a problem</a></li>
+        <li><a href="https://github.com/WhatMeansGithub/OpenCrate-releases">GitHub</a></li>
+      </ul></div>
+      <div><h4>Legal</h4><ul>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="terms.html">Terms of service</a></li>
+        <li><a href="https://www.gnu.org/licenses/gpl-3.0.html">GPL-3.0 licence</a></li>
+      </ul></div>
+    </div>
+    <div class="foot-legal">
+      <span>© <span data-year>2026</span> OpenCrate. Free software under the GPL-3.0.</span>
+      <span>Not affiliated with AlphaTheta (Rekordbox), inMusic (Engine DJ) or Native Instruments (Traktor).</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
