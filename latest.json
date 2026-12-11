@@ -10,6 +10,10 @@
     "darwin-x86_64": {
       "url": "https://github.com/WhatMeansGithub/OpenCrate-releases/releases/download/v0.1.32-alpha/OpenCrate_x64.app.tar.gz",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNmhKSm10bnkrWXNEM2lIUFdFQ0plbWFpelIrWmtSQ1gxUkEzZjVXK0pyaUtWbGQrc1RDa0pQYWNETzVSQ0ZNbU1zbXdyRlF0YUl6QjFKd25TWUhoUzNuSUxuZG1reUFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDI3MDM2CWZpbGU6T3BlbkNyYXRlLmFwcC50YXIuZ3oJdmVyc2lvbjowLjEuMzIKb0FJVktvclorVDg3WWVIKzA4R2o4UXNYc2NnWm5oUkc5NzlFUkNRV1VkNUVMZ3Q1U3poNGVQdkp2YmV1TnEvLzdSdzNDMHNkTTNCUStSOTVrcExzQUE9PQo="
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/WhatMeansGithub/OpenCrate-releases/releases/download/v0.1.32-alpha/OpenCrate_0.1.32_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTNmhKSm10bnkrWWp6blEweGwzVndtUnA1YTMyNVpyeTEwMkx5ZkpwNjhNbzl6UnExNVAvdE9KcENienhwNXJ1ZWlybDJzeXJUWWp4ZElEU2h5SzF2OVVxT0kwSDRyNUEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDI3NDcxCWZpbGU6T3BlbkNyYXRlXzAuMS4zMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjMyCi9mRDFXb1ZveHZTWjZ5QjRGTWlkNXlDamxmUmlrUllBcXNES2pmWmhhZWp1ZHAvMTcrc2RCUjFRYy9FZ1IyMEtQQlRBUytyYlBOQU43ZmV5RFJOVENBPT0K"
     }
   }
 }
